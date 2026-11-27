@@ -16,7 +16,8 @@ export function releaseConfig(mode){
  if(env.VITE_FC_ENABLE_DEMO||env.FAMILYCONNECT_DEMO)throw Error('Demonstration flags are forbidden in release builds.');
  const media=env.VITE_FC_MEDIA_URL||'';
  if(media&&!clean&&(new URL(media).protocol!=='https:'||['localhost','127.0.0.1'].includes(new URL(media).hostname)))throw Error('Release media endpoint must use remote HTTPS.');
- const outDir=clean?'dist-cleancheck':'dist-release';
+ const outDir=clean?'dist-cleancheck':(env.FAMILYCONNECT_RELEASE_OUTPUT||'dist-release');
+ if(!['dist-cleancheck','dist-release','dist-hosted-update'].includes(outDir))throw Error('Unapproved release output directory');
  return defineConfig({plugins:[react(),{name:'release-data-boundary',enforce:'post',generateBundle(_options,bundle){
   for(const item of Object.values(bundle))if(item.type==='chunk')for(const id of Object.keys(item.modules))if(/(?:fixture(?:100|300)?\.(?:js|mjs)|premium-samples\.js|FamilyPrototype\.jsx|\/scripts\/|\/output\/|\/src\/pages\/)/.test(id.replaceAll('\\','/')))throw Error('Release contains prohibited demonstration or legacy module: '+id);
  },closeBundle(){copyFileSync(resolve(outDir,'phase6.html'),resolve(outDir,'index.html'));writeFileSync(resolve(outDir,'release-manifest.json'),JSON.stringify({environment:target,demonstrations:false,publicAssetsCopied:false,deployable:!clean,signupAllowed:env.VITE_FC_ALLOW_SIGNUP==='true',mediaEnabled:!!media},null,2));}}],

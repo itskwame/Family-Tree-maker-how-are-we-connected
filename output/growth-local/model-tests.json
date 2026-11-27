@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "name": "Curated weekly prompt stable within UTC week; no API or AI dependency",
+      "passed": true
+    },
+    {
+      "name": "Active effort clock caps idle time; counts explicit interactions",
+      "passed": true
+    },
+    {
+      "name": "Digest requires verified admission, current membership, opt-in and real activity",
+      "passed": true
+    },
+    {
+      "name": "Unsubscribe tamper rejected; token authorizes unsubscribe only",
+      "passed": true
+    },
+    {
+      "name": "Generic digest contains no private family content or authenticated session token",
+      "passed": true
+    }
+  ],
+  "digestDeliveryEnabled": false,
+  "realEmailsSent": 0
+}

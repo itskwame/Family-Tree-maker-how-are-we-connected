@@ -1,0 +1,26 @@
+{
+  "at": "2026-11-27T21:50:38.084Z",
+  "snapshotMatched": true,
+  "originalTablesPreserved": 88,
+  "authAccountsPreserved": true,
+  "forcedFailureRolledBack": true,
+  "network": "none",
+  "ports": 0,
+  "migrations": [
+    {
+      "file": "20261127000100_growth_engagement.sql",
+      "sha256": "e072a786d14541c6b23049f9f8acd2cb79f6be7bb52ea3b4d6608059346618c0"
+    },
+    {
+      "file": "20261127000200_growth_guidance.sql",
+      "sha256": "e1ed9f9056d5e9ae864cd246e8a9e9e24aa0bc939d27b565be8536cbfefdb0e3"
+    },
+    {
+      "file": "20261127000300_onboarding_measurement.sql",
+      "sha256": "5a12ba4be327fe77f3034ac2f25a3baee49df9ac73f26aef768fb063a1ab4b03"
+    }
+  ],
+  "transactionSha256": "24bb68193cfddc3d33a672dea47f35bc2380b8bf45601f3ec3af7eb5ca256c74",
+  "rlsTables": 45,
+  "hostedWrites": false
+}

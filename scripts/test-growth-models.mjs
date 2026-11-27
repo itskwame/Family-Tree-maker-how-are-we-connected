@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {mkdirSync,writeFileSync} from 'node:fs';
+import {randomBytes} from 'node:crypto';
+import {questionOfWeek,createEffortClock,familyQuestions} from '../src/phase6/engagement-model.mjs';
+import {planDigest,renderDigest,unsubscribeToken,verifyUnsubscribe} from './growth-digest.mjs';
+const secret=randomBytes(32).toString('hex'),user='local-opaque-user',token=unsubscribeToken(user,secret),checks=[];
+const check=(name,fn)=>{fn();checks.push({name,passed:true})};
+check('Curated weekly prompt stable within UTC week; no API or AI dependency',()=>{assert.equal(questionOfWeek(new Date('2026-11-23')),questionOfWeek(new Date('2026-11-29')));assert(familyQuestions.length>=12)});
+check('Active effort clock caps idle time; counts explicit interactions',()=>{let t=0;const c=createEffortClock(()=>t);t=5000;c.touch();t+=120000;c.touch();assert.equal(c.result().activeSeconds,35);assert.equal(c.result().clicks,2)});
+check('Digest requires verified admission, current membership, opt-in and real activity',()=>{const p={user,verified:true,admitted:true,hasMembership:true,optedIn:true,hasActivity:true};assert(planDigest(p));for(const k of ['verified','admitted','hasMembership','optedIn','hasActivity'])assert(!planDigest({...p,[k]:false}));assert(!planDigest({...p,daily:20}));assert(!planDigest({...p,weekly:100}));assert(!planDigest({...p,weekSent:true}));});
+check('Unsubscribe tamper rejected; token authorizes unsubscribe only',()=>{assert.equal(verifyUnsubscribe(token,secret),user);assert.equal(verifyUnsubscribe(token+'x',secret),null)});
+check('Generic digest contains no private family content or authenticated session token',()=>{const d=renderDigest({appOrigin:'http://127.0.0.1:5297',unsubscribeUrl:'http://127.0.0.1:5297/unsubscribe?token='+token});assert(!/birthday|photo|message contents|Cedar|Alex/.test(d.text));mkdirSync('output/growth-local/private',{recursive:true});writeFileSync('output/growth-local/private/digest-preview.eml',`Subject: ${d.subject}\nContent-Type: text/plain; charset=utf-8\n\n${d.text}`)});
+writeFileSync('output/growth-local/model-tests.json',JSON.stringify({checks,digestDeliveryEnabled:false,realEmailsSent:0},null,2));console.log(JSON.stringify(checks,null,2));

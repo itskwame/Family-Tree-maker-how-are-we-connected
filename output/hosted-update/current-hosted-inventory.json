@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-11-27T20:12:32.514666+00:00",
+  "project": "jmsntxwkaneluqgnzzim",
+  "inventory": {
+    "posts": 0,
+    "people": 2,
+    "objects": 0,
+    "accounts": 3,
+    "networks": 1,
+    "readonly": "on",
+    "proposals": 1,
+    "rls_tables": 38,
+    "invitations": 1,
+    "memberships": 1,
+    "administrators": 1,
+    "migration_count": 20,
+    "growth_installed": false,
+    "verified_approved_accounts": 1
+  },
+  "auth": {
+    "site_url": "https://familyconnect-test--howareweconnected.netlify.app",
+    "uri_allow_list": "https://familyconnect-test--howareweconnected.netlify.app/phase6.html",
+    "disable_signup": true,
+    "mailer_autoconfirm": false,
+    "smtp_host": "smtp.resend.com",
+    "smtp_port": "465"
+  },
+  "hostedWrites": false
+}

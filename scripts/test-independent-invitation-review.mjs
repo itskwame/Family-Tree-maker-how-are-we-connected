@@ -1,0 +1,20 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {randomUUID} from 'node:crypto';
+import assert from 'node:assert/strict';
+import {admin,client,rpc,sql} from './beta-final-local.mjs';
+const f=JSON.parse(readFileSync('output/growth-local/private/browser-fixture.json')),owner=client(),reviewer=client();
+for(const [c,n] of [[owner,'owner'],[reviewer,'reviewer']])assert.ifError((await c.auth.signInWithPassword({email:f.accounts[n].email,password:f.password})).error);
+const tag=Date.now(),email=`admin-recipient-${tag}@example.test`,password=randomUUID()+'Aa!9';
+const made=await admin.auth.admin.createUser({email,password,email_confirm:true});assert.ifError(made.error);const uid=made.data.user.id,c=client();assert.ifError((await c.auth.signInWithPassword({email,password})).error);
+await rpc(admin,'fc_beta_authorize',{target:uid,approved:true,allow_found:false,reason:'Local review regression'});
+await rpc(admin,'fc_beta_assign_admin',{target:uid,network:f.network,reason:'Local reviewer recipient test'});
+const p=await rpc(owner,'fc_action',{action:'add_relative',payload:{subject_id:f.person,relation:'other',kind:'unknown',category:'Relative',first:'Reviewer',last:String(tag),age_class:'adult',request_id:randomUUID()}});
+const i=await rpc(owner,'fc_action',{action:'create_invitation',payload:{target_id:p.person_id,inviter_id:f.person,email}});
+assert((await c.rpc('fc_action',{action:'approve_invitation',payload:{id:i.id}})).error);
+sql(`update familyconnect.invitations set approved_by='${uid}' where id='${i.id}'`);
+assert((await c.rpc('fc_action',{action:'accept_invitation',payload:{token:i.token}})).error);
+await rpc(reviewer,'fc_action',{action:'approve_invitation',payload:{id:i.id}});
+await rpc(admin,'fc_beta_authorize',{target:f.accounts.reviewer.id,approved:false,allow_found:false,reason:'Local revoked reviewer regression'});
+try{assert((await c.rpc('fc_action',{action:'accept_invitation',payload:{token:i.token}})).error)}finally{await rpc(admin,'fc_beta_authorize',{target:f.accounts.reviewer.id,approved:true,allow_found:false,reason:'Restore local test reviewer'})}
+await rpc(c,'fc_action',{action:'accept_invitation',payload:{token:i.token}});
+writeFileSync('output/hosted-update/independent-review-tests.json',JSON.stringify({recipientSelfApprovalDenied:true,historicalSelfApprovalCannotBeConsumed:true,revokedReviewerDenied:true,independentReviewAccepted:true,hostedWrites:false},null,2));console.log('PASS four independent individual-review security regression checks');

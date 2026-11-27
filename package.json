@@ -35,7 +35,12 @@
     "test:clean-start": "node scripts/test-clean-start.mjs",
     "cost:estimate": "node scripts/estimate-costs.mjs",
     "cost:check": "node scripts/cost-check.mjs",
-    "test:cost": "node scripts/test-cost-images.mjs && node scripts/test-cost-alerts.mjs && node scripts/test-cost-controls.mjs"
+    "test:cost": "node scripts/test-cost-images.mjs && node scripts/test-cost-alerts.mjs && node scripts/test-cost-controls.mjs",
+    "test:growth:models": "node scripts/test-growth-models.mjs",
+    "test:growth:database": "node scripts/test-growth-local.mjs",
+    "test:growth:integration": "node scripts/test-growth-integration.mjs",
+    "test:growth:browser": "node scripts/test-growth-browser.mjs",
+    "build:growth:local": "node scripts/build-growth-local.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.57.4",

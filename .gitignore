@@ -29,3 +29,6 @@ local/hosted-rehearsal-20261116-b/
 local/beta-final/
 local/beta-restore/
 output/hosted-beta/final/private/
+output/growth-local/private/
+dist-hosted-update/
+output/hosted-update/linux-package/

@@ -1,0 +1,55 @@
+{
+  "localUrl": "http://127.0.0.1:60321",
+  "checks": [
+    {
+      "name": "Seven and thirty day reusable links; no arbitrary expiry; hashed tokens only",
+      "passed": true
+    },
+    {
+      "name": "Fifty relatives can reuse one group-chat link without receiving family access",
+      "passed": true
+    },
+    {
+      "name": "Repeated requests idempotent; forwarded link grants no claim or admission",
+      "passed": true
+    },
+    {
+      "name": "Link creator cannot review; different branch administrator cannot review",
+      "passed": true
+    },
+    {
+      "name": "Verified independent review plus platform admission plus self-confirmation required",
+      "passed": true
+    },
+    {
+      "name": "Cousin with unknown path joins without fabricated ancestry",
+      "passed": true
+    },
+    {
+      "name": "Duplicate names require existing record review; no automatic merge or second profile",
+      "passed": true
+    },
+    {
+      "name": "Revocation and expiration invalidate preview and pending admission",
+      "passed": true
+    },
+    {
+      "name": "Independent partnership review creates partnership only; no parentage",
+      "passed": true
+    },
+    {
+      "name": "Saved onboarding is private, resumable and bounded",
+      "passed": true
+    },
+    {
+      "name": "Family events isolated; birthday visibility respected; preferences default to no digest/measurement",
+      "passed": true
+    },
+    {
+      "name": "Measurements opt-in; no text metadata; opting out deletes usage",
+      "passed": true
+    }
+  ],
+  "groupSize": 50,
+  "hostedChanges": false
+}

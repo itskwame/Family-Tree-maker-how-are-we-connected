@@ -1,5 +1,5 @@
 [CmdletBinding()]
-param([ValidateSet('preflight','backup','verify')][string]$Stage='preflight')
+param([ValidateSet('preflight','backup','verify')][string]$Stage='preflight', [ValidateSet('original','growth-update')][string]$Purpose='original')
 $ErrorActionPreference='Stop'
 $vault=Join-Path $env:LOCALAPPDATA 'FamilyConnect\Recovery\jmsntxwkaneluqgnzzim'
 $acl=Get-Acl -LiteralPath $vault
@@ -10,7 +10,7 @@ $config=Get-Content -LiteralPath (Join-Path $vault 'connection.json') -Raw | Con
 $secure=Get-Content -LiteralPath (Join-Path $vault 'database-password.dpapi') -Raw | ConvertTo-SecureString
 $ptr=[System.Runtime.InteropServices.Marshal]::SecureStringToBSTR($secure)
 try {
- $payload=@{vault=$vault;connection=$config;password=[System.Runtime.InteropServices.Marshal]::PtrToStringBSTR($ptr);stage=$Stage}|ConvertTo-Json -Compress
+ $payload=@{vault=$vault;connection=$config;password=[System.Runtime.InteropServices.Marshal]::PtrToStringBSTR($ptr);stage=$Stage;purpose=$Purpose}|ConvertTo-Json -Compress
  $info=New-Object System.Diagnostics.ProcessStartInfo
  $info.FileName=(Get-Command node).Source
  $info.Arguments='scripts/hosted-recovery-runner.mjs'

@@ -1,6 +1,6 @@
 {
   "cpu": "Intel(R) Core(TM) Ultra 5 125U",
-  "node": "v18.20.8",
+  "node": "v26.13.1",
   "width": 27149,
   "height": 1914,
   "people": 300,
@@ -15,25 +15,25 @@
   },
   "runs": [
     {
-      "wallMs": 13004.985700011253,
-      "layoutMs": 13004.3192999959,
+      "wallMs": 18081.504699999998,
+      "layoutMs": 18080.7059,
       "memory": {
-        "rss": 173522944,
-        "heapTotal": 129994752,
-        "heapUsed": 96644832,
-        "external": 7495188,
-        "arrayBuffers": 10626
+        "rss": 224198656,
+        "heapTotal": 167141376,
+        "heapUsed": 113636320,
+        "external": 6131647,
+        "arrayBuffers": 138087
       }
     },
     {
-      "wallMs": 11772.231000006199,
-      "layoutMs": 11772.057700037956,
+      "wallMs": 6351.237400000005,
+      "layoutMs": 6351.1561,
       "memory": {
-        "rss": 253894656,
-        "heapTotal": 209633280,
-        "heapUsed": 185655120,
-        "external": 7495228,
-        "arrayBuffers": 10626
+        "rss": 303448064,
+        "heapTotal": 242049024,
+        "heapUsed": 188504160,
+        "external": 6131687,
+        "arrayBuffers": 138087
       }
     }
   ]

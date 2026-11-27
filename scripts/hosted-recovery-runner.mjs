@@ -12,9 +12,11 @@ assert.equal(c.project,ref);assert.equal(c.port,5432);assert.equal(c.database,'p
 assert(c.host===`db.${ref}.supabase.co`||/^aws-[0-9]+-[a-z0-9-]+\.pooler\.supabase\.com$/.test(c.host));
 assert.equal(c.user,c.host.startsWith('db.')?'postgres':`postgres.${ref}`);
 assert.equal(resolve(vault),resolve(process.env.LOCALAPPDATA,'FamilyConnect','Recovery',ref));
-const runDir=stage==='verify'?JSON.parse(readFileSync(join(vault,'latest-capture.json'))).runDir:join(vault,'capture-'+new Date().toISOString().replaceAll(/[:.]/g,'-'));
+const purpose=input.purpose||'original';assert(['original','growth-update'].includes(purpose));
+const pointer=purpose==='original'?'latest-capture.json':'growth-update-latest.json';
+const runDir=stage==='verify'?JSON.parse(readFileSync(join(vault,pointer))).runDir:join(vault,(purpose==='original'?'capture-':'growth-update-')+new Date().toISOString().replaceAll(/[:.]/g,'-'));
 assert(resolve(runDir).startsWith(resolve(vault)+'\\'));
-if(stage!=='verify'){mkdirSync(runDir);writeFileSync(join(vault,'latest-capture.json'),JSON.stringify({runDir,stage}));}
+if(stage!=='verify'){mkdirSync(runDir);writeFileSync(join(vault,pointer),JSON.stringify({runDir,stage}));}
 copyFileSync(join(vault,'supabase-ca.crt'),join(runDir,'supabase-ca.crt'));
 const commands=[];
 function source(script,label){

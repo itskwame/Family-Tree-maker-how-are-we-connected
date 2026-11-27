@@ -1,0 +1,56 @@
+{
+  "files": [
+    {
+      "file": "_headers",
+      "sha256": "6487393955d6c9e430042a35f5a4c3cf5296c0b5f9aaed9c88b25430f8d12db6",
+      "bytes": 163
+    },
+    {
+      "file": "_redirects",
+      "sha256": "f90462d57211eedaef87f9bf9eb14eba17383c0a07e65c36c7ab33ee7d01d5cb",
+      "bytes": 60
+    },
+    {
+      "file": "assets/elk-worker.min-CA_rswGg.js",
+      "sha256": "30c1f1db1d6e769b4e1206c46af92f0dd545845e1990badabc545bf46b2df217",
+      "bytes": 1433740
+    },
+    {
+      "file": "assets/elk.bundled-rAhhgNZn.js",
+      "sha256": "ad917ddb12cf44e678cbe39a7111b668190ba08079955e232da657c92f91435d",
+      "bytes": 1441096
+    },
+    {
+      "file": "assets/layout.worker-D-i2Hz87.js",
+      "sha256": "8595d1ad0d82242b38c8538b72b88133381741f70d4553362e16889a6d8d80b1",
+      "bytes": 10396
+    },
+    {
+      "file": "assets/phase6-BgdEVJse.css",
+      "sha256": "00b8149d64c60f0cc79fabe212881039869d422b771ea4d8a3b905f0ff1736f2",
+      "bytes": 20332
+    },
+    {
+      "file": "assets/phase6-CXRNWskz.js",
+      "sha256": "45a92728bef75e021da2337bf1971f8a8e4b8d5c2bf561305cec79f225587058",
+      "bytes": 425549
+    },
+    {
+      "file": "index.html",
+      "sha256": "39d40fe044eb5c19f9cced9f331603e4aa3b12b8d487a38e3480e856dcb06b46",
+      "bytes": 382
+    },
+    {
+      "file": "phase6.html",
+      "sha256": "39d40fe044eb5c19f9cced9f331603e4aa3b12b8d487a38e3480e856dcb06b46",
+      "bytes": 382
+    },
+    {
+      "file": "release-manifest.json",
+      "sha256": "40a73fece960671b45575cae534c2833e91ebafc46b4efd59cdadec342c67f62",
+      "bytes": 165
+    }
+  ],
+  "deployed": false,
+  "mediaRuntimeActivationRequiresApproval": true
+}

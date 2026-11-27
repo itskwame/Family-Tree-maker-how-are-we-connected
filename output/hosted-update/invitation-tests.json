@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "name": "Public signup disabled in local Auth rehearsal",
+      "passed": true
+    },
+    {
+      "name": "individual: one local confirmation email verifies identity before sign-in",
+      "passed": true
+    },
+    {
+      "name": "individual: independent review, separate platform admission and explicit profile acceptance required",
+      "passed": true
+    },
+    {
+      "name": "group: one local confirmation email verifies identity before sign-in",
+      "passed": true
+    },
+    {
+      "name": "group: independent review, separate platform admission and explicit profile acceptance required",
+      "passed": true
+    }
+  ],
+  "localMailpitOnly": true,
+  "realEmailsSent": 0,
+  "hostedWrites": false
+}

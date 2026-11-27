@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "name": "Management returns 50 scoped requests and correct statuses without ambiguous SQL",
+      "passed": true
+    },
+    {
+      "name": "Weekly answer reuses posts; comments and reactions appear in personalized highlights",
+      "passed": true
+    },
+    {
+      "name": "Opt-in onboarding counts work before membership without granting access",
+      "passed": true
+    },
+    {
+      "name": "Synthetic D7/D30 cohorts exclude immature users; no claimed real retention",
+      "passed": true
+    },
+    {
+      "name": "All new tables deny direct browser writes; no privileged helper exposed",
+      "passed": true
+    }
+  ],
+  "hostedChanges": false
+}

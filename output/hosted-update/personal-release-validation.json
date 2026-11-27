@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-11-27T21:29:45.750Z",
+  "manifest": {
+    "environment": "private-beta",
+    "demonstrations": false,
+    "publicAssetsCopied": false,
+    "deployable": true,
+    "signupAllowed": false,
+    "mediaEnabled": true
+  },
+  "checks": [
+    {
+      "width": 1280,
+      "existingAccountOnly": true,
+      "noPrivateDataRequests": true,
+      "noHorizontalOverflow": true,
+      "emailRequestIntercepted": true,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "existingAccountOnly": true,
+      "noPrivateDataRequests": true,
+      "noHorizontalOverflow": true,
+      "emailRequestIntercepted": true,
+      "pageErrors": []
+    },
+    {
+      "unapprovedSessionBlocked": true,
+      "noPrivateSnapshotRequested": true,
+      "networkCreationUnavailable": true,
+      "scope": "mocked session; no hosted account mutated"
+    }
+  ],
+  "files": {
+    "assets/elk-worker.min-CA_rswGg.js": "30c1f1db1d6e769b4e1206c46af92f0dd545845e1990badabc545bf46b2df217",
+    "assets/elk.bundled-rAhhgNZn.js": "ad917ddb12cf44e678cbe39a7111b668190ba08079955e232da657c92f91435d",
+    "assets/layout.worker-D-i2Hz87.js": "8595d1ad0d82242b38c8538b72b88133381741f70d4553362e16889a6d8d80b1",
+    "assets/phase6-BgdEVJse.css": "00b8149d64c60f0cc79fabe212881039869d422b771ea4d8a3b905f0ff1736f2",
+    "assets/phase6-CXRNWskz.js": "45a92728bef75e021da2337bf1971f8a8e4b8d5c2bf561305cec79f225587058",
+    "index.html": "39d40fe044eb5c19f9cced9f331603e4aa3b12b8d487a38e3480e856dcb06b46",
+    "phase6.html": "39d40fe044eb5c19f9cced9f331603e4aa3b12b8d487a38e3480e856dcb06b46",
+    "release-manifest.json": "40a73fece960671b45575cae534c2833e91ebafc46b4efd59cdadec342c67f62",
+    "_headers": "6487393955d6c9e430042a35f5a4c3cf5296c0b5f9aaed9c88b25430f8d12db6"
+  },
+  "liveEmailSent": false,
+  "liveSignInTested": false
+}

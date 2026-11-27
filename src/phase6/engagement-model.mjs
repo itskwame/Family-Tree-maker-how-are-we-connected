@@ -1,0 +1,6 @@
+export const familyQuestions=Object.freeze(['What meal reminds you of home?','What is a family saying you still use?','Who taught you something you still enjoy?','What small tradition would you like to keep?','What place holds a happy family memory?','What song reminds you of someone you love?','What was your favourite childhood game?','What advice would you pass to a younger relative?','What ordinary moment made you smile this week?','What family recipe would you like to learn?','What is something you appreciate about a relative?','What story would you like the next generation to hear?']);
+export function questionOfWeek(date=new Date()){return familyQuestions[Math.floor((Date.UTC(date.getUTCFullYear(),date.getUTCMonth(),date.getUTCDate())-Date.UTC(2026,0,5))/604800000)%familyQuestions.length]||familyQuestions[0]}
+export function createEffortClock(now=()=>performance.now()){
+ let started=now(),last=started,active=0,clicks=0,paused=false;
+ return {touch(){const t=now();if(!paused)active+=Math.min(30000,Math.max(0,t-last));last=t;paused=false;clicks++},result(){return {activeSeconds:Math.round(active/1000),elapsedSeconds:Math.round((now()-started)/1000),clicks}},pause(){paused=true;last=now()}};
+}
