@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-11-27T14:58:15.377245+00:00",
+  "results": [
+    {
+      "url": "https://howareweconnected.com/",
+      "resolvedUrl": "https://howareweconnected.com/",
+      "status": 200,
+      "sha256": "1225165466a7205b264dba3fc6440e608441c5406939c80a27a5981c6cc52392",
+      "bytes": 39804,
+      "server": "Netlify"
+    },
+    {
+      "url": "https://howareweconnected.com/phase6.html",
+      "resolvedUrl": "https://howareweconnected.com/phase6.html",
+      "status": 200,
+      "sha256": "1225165466a7205b264dba3fc6440e608441c5406939c80a27a5981c6cc52392",
+      "bytes": 39804,
+      "server": "Netlify"
+    },
+    {
+      "url": "https://howareweconnected.netlify.app/",
+      "resolvedUrl": "https://howareweconnected.netlify.app/",
+      "status": 200,
+      "sha256": "1225165466a7205b264dba3fc6440e608441c5406939c80a27a5981c6cc52392",
+      "bytes": 39804,
+      "server": "Netlify"
+    },
+    {
+      "url": "https://familyconnect-test--howareweconnected.netlify.app/phase6.html",
+      "status": 404
+    }
+  ]
+}

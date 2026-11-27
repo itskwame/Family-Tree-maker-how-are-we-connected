@@ -1,0 +1,22 @@
+{
+  "preparedAt": "2026-11-27T15:45:52.998Z",
+  "project": "jmsntxwkaneluqgnzzim",
+  "capture": "capture-2026-11-27T15-24-42-972Z",
+  "sourceMigrations": 20,
+  "sourceTransactionSha256": "a165f5b51208d64fc61b761505af2f8b09603fad26aac3ae4f3c539d5a6b4390",
+  "guardedTransactionSha256": "a0027e77328a31bf0f7abd523f60be1a9613bf4711914dd28fa3d35f391108f5",
+  "guardedTransactionPath": "C:\\Users\\kwame\\AppData\\Local\\FamilyConnect\\Recovery\\jmsntxwkaneluqgnzzim\\capture-2026-11-27T15-24-42-972Z\\cutover\\guarded-transaction.sql",
+  "freezeGuardSha256": "301027cbbc3f50c99195c8729612c354555d4d4212f49e3568a9fe0d78347a6e",
+  "lockedTables": 36,
+  "originalTablesCompared": 51,
+  "lockMode": "SHARE ROW EXCLUSIVE",
+  "lockTimeout": "5s",
+  "transactionTimeout": "120s",
+  "excludedManagedTables": [
+    "auth.schema_migrations",
+    "storage.migrations",
+    "storage.buckets_vectors",
+    "storage.vector_indexes"
+  ],
+  "hostedExecuted": false
+}

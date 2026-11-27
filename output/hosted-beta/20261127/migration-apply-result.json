@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-27T16:55:38.835Z",
+  "stage": "apply",
+  "project": "jmsntxwkaneluqgnzzim",
+  "passed": true,
+  "psqlExit": 0,
+  "sha256": "a0027e77328a31bf0f7abd523f60be1a9613bf4711914dd28fa3d35f391108f5",
+  "hostedWrites": true,
+  "postCommitVerificationRequired": true
+}

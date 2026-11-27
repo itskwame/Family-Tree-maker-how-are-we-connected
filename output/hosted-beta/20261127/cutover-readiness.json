@@ -1,0 +1,254 @@
+{
+  "checkedAt": "2026-11-27T15:48:23.185458+00:00",
+  "project": "jmsntxwkaneluqgnzzim",
+  "scope": "GET and read-only SQL only",
+  "rest": [
+    {
+      "role": "anon",
+      "path": "/rest/v1/",
+      "status": 401,
+      "error": {
+        "message": "Invalid API key"
+      }
+    },
+    {
+      "role": "anon",
+      "path": "/rest/v1/families?select=id&limit=0",
+      "status": 200
+    },
+    {
+      "role": "anon",
+      "path": "/auth/v1/settings",
+      "status": 200
+    },
+    {
+      "role": "service_role",
+      "path": "/rest/v1/",
+      "status": 200,
+      "is_openapi": true
+    }
+  ],
+  "database": {
+    "status": 201,
+    "result": [
+      {
+        "readiness": {
+          "tables": [
+            {
+              "table": "audit_log_entries",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "custom_oauth_providers",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "flow_state",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "identities",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "instances",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "mfa_amr_claims",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "mfa_challenges",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "mfa_factors",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "mfa_recovery_code_sets",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "mfa_recovery_codes",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "oauth_authorizations",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "oauth_client_states",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "oauth_clients",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "oauth_consents",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "one_time_tokens",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "refresh_tokens",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "saml_providers",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "saml_relay_states",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "schema_migrations",
+              "schema": "auth",
+              "lock_allowed": false
+            },
+            {
+              "table": "scim_tokens",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "scim_users",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "sessions",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "sso_domains",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "sso_providers",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "users",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "webauthn_challenges",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "webauthn_credentials",
+              "schema": "auth",
+              "lock_allowed": true
+            },
+            {
+              "table": "families",
+              "schema": "public",
+              "lock_allowed": true
+            },
+            {
+              "table": "family_memberships",
+              "schema": "public",
+              "lock_allowed": true
+            },
+            {
+              "table": "invites",
+              "schema": "public",
+              "lock_allowed": true
+            },
+            {
+              "table": "bucket_lifecycle_states",
+              "schema": "storage",
+              "lock_allowed": true
+            },
+            {
+              "table": "buckets",
+              "schema": "storage",
+              "lock_allowed": true
+            },
+            {
+              "table": "buckets_analytics",
+              "schema": "storage",
+              "lock_allowed": true
+            },
+            {
+              "table": "buckets_vectors",
+              "schema": "storage",
+              "lock_allowed": false
+            },
+            {
+              "table": "lifecycle_abandoned_artifacts",
+              "schema": "storage",
+              "lock_allowed": true
+            },
+            {
+              "table": "migrations",
+              "schema": "storage",
+              "lock_allowed": false
+            },
+            {
+              "table": "objects",
+              "schema": "storage",
+              "lock_allowed": true
+            },
+            {
+              "table": "s3_multipart_uploads",
+              "schema": "storage",
+              "lock_allowed": true
+            },
+            {
+              "table": "s3_multipart_uploads_parts",
+              "schema": "storage",
+              "lock_allowed": true
+            },
+            {
+              "table": "vector_indexes",
+              "schema": "storage",
+              "lock_allowed": false
+            }
+          ],
+          "readonly": "on",
+          "project_ref": null,
+          "cron_present": false,
+          "pg_net_present": false,
+          "runtime_permissions": {
+            "supautils.superuser": "supabase_admin",
+            "supautils.policy_grants": "{\"postgres\":[\"auth.audit_log_entries\",\"auth.flow_state\",\"auth.identities\",\"auth.instances\",\"auth.mfa_amr_claims\",\"auth.mfa_challenges\",\"auth.mfa_factors\",\"auth.oauth_clients\",\"auth.one_time_tokens\",\"auth.refresh_tokens\",\"auth.saml_providers\",\"auth.saml_relay_states\",\"auth.sessions\",\"auth.sso_domains\",\"auth.sso_providers\",\"auth.users\",\"realtime.messages\",\"realtime.subscription\",\"storage.buckets\",\"storage.buckets_analytics\",\"storage.objects\",\"storage.prefixes\",\"storage.s3_multipart_uploads\",\"storage.s3_multipart_uploads_parts\"]}",
+            "shared_preload_libraries": "pg_stat_statements, pgaudit, plpgsql, plpgsql_check, pg_cron, pg_net, pgsodium, auto_explain, pg_tle, plan_filter, supabase_vault",
+            "session_preload_libraries": "supautils",
+            "supautils.privileged_role": "supabase_privileged_role",
+            "supautils.drop_trigger_grants": "{\"postgres\":[\"auth.audit_log_entries\",\"auth.flow_state\",\"auth.identities\",\"auth.instances\",\"auth.mfa_amr_claims\",\"auth.mfa_challenges\",\"auth.mfa_factors\",\"auth.oauth_clients\",\"auth.one_time_tokens\",\"auth.refresh_tokens\",\"auth.saml_providers\",\"auth.saml_relay_states\",\"auth.sessions\",\"auth.sso_domains\",\"auth.sso_providers\",\"auth.users\",\"realtime.messages\",\"realtime.subscription\",\"storage.buckets\",\"storage.buckets_analytics\",\"storage.objects\",\"storage.prefixes\",\"storage.s3_multipart_uploads\",\"storage.s3_multipart_uploads_parts\"]}"
+          }
+        }
+      }
+    ]
+  }
+}

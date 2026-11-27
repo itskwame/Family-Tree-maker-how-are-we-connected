@@ -1,0 +1,15 @@
+{
+  "sha256": "77602acf7a74b696ca93e607f67416a08277d6b3c413ab068e7b89f6df8d1831",
+  "files": {
+    "_headers": "6487393955d6c9e430042a35f5a4c3cf5296c0b5f9aaed9c88b25430f8d12db6",
+    "assets/elk-worker.min-CA_rswGg.js": "30c1f1db1d6e769b4e1206c46af92f0dd545845e1990badabc545bf46b2df217",
+    "assets/elk.bundled-rAhhgNZn.js": "ad917ddb12cf44e678cbe39a7111b668190ba08079955e232da657c92f91435d",
+    "assets/layout.worker-D-i2Hz87.js": "8595d1ad0d82242b38c8538b72b88133381741f70d4553362e16889a6d8d80b1",
+    "assets/phase6-B_K1UMzu.js": "091d5fe0074c2a5197b46e4da8eb397c4692f6387237ec33762a22d8a364736c",
+    "assets/phase6-CZpRoHqV.css": "605b0353f76308acab78120ec0de8521f6e4af94253f70f29af654e5a2dab634",
+    "index.html": "12d0f8e696c6c66423616a6802a1d48ad86f1c6c6a18cfe8691595b32176a96c",
+    "phase6.html": "12d0f8e696c6c66423616a6802a1d48ad86f1c6c6a18cfe8691595b32176a96c",
+    "release-manifest.json": "8eec68730d2f5007ca2046b23ce21b5c3c01c9bb0e8a154aaa54aa0261a6a01d"
+  },
+  "algorithm": "SHA256 of sorted relative path + space + file SHA256 + LF"
+}

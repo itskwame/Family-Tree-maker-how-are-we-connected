@@ -1,0 +1,352 @@
+{
+  "at": "2026-11-27T16:58:25.873Z",
+  "stage": "post",
+  "project": "jmsntxwkaneluqgnzzim",
+  "passed": true,
+  "migrationInstalled": true,
+  "migrations": 20,
+  "familyTables": 38,
+  "authUsers": 2,
+  "authIdentities": 2,
+  "originalTablesCompared": 51,
+  "checks": {
+    "backup_still_intact": true,
+    "original_rows_preserved": true,
+    "whole_auth_rows_preserved": true,
+    "two_accounts": true,
+    "two_identities": true,
+    "original_table_owners_rls_and_grants_preserved_except_quarantine": true,
+    "original_roles_unchanged": true,
+    "role_memberships_unchanged": true,
+    "default_grants_unchanged": true,
+    "extensions_unchanged": true,
+    "original_functions_unchanged": true,
+    "ledger_exact": true,
+    "all_family_tables_rls": true,
+    "no_automatic_admission_or_identity": true,
+    "email_confirmation_unchanged": true,
+    "legacy_api_quarantined": true,
+    "anonymous_rpc_scope": true,
+    "worker_and_admin_rpcs_private": true,
+    "security_definer_paths_pinned": true,
+    "no_direct_storage_write_policies": true,
+    "notifications_only": true,
+    "private_bucket_exact": true
+  },
+  "rowChecks": [
+    {
+      "table": "auth.audit_log_entries",
+      "passed": true
+    },
+    {
+      "table": "auth.custom_oauth_providers",
+      "passed": true
+    },
+    {
+      "table": "auth.flow_state",
+      "passed": true
+    },
+    {
+      "table": "auth.identities",
+      "passed": true
+    },
+    {
+      "table": "auth.instances",
+      "passed": true
+    },
+    {
+      "table": "auth.mfa_amr_claims",
+      "passed": true
+    },
+    {
+      "table": "auth.mfa_challenges",
+      "passed": true
+    },
+    {
+      "table": "auth.mfa_factors",
+      "passed": true
+    },
+    {
+      "table": "auth.mfa_recovery_code_sets",
+      "passed": true
+    },
+    {
+      "table": "auth.mfa_recovery_codes",
+      "passed": true
+    },
+    {
+      "table": "auth.oauth_authorizations",
+      "passed": true
+    },
+    {
+      "table": "auth.oauth_client_states",
+      "passed": true
+    },
+    {
+      "table": "auth.oauth_clients",
+      "passed": true
+    },
+    {
+      "table": "auth.oauth_consents",
+      "passed": true
+    },
+    {
+      "table": "auth.one_time_tokens",
+      "passed": true
+    },
+    {
+      "table": "auth.refresh_tokens",
+      "passed": true
+    },
+    {
+      "table": "auth.saml_providers",
+      "passed": true
+    },
+    {
+      "table": "auth.saml_relay_states",
+      "passed": true
+    },
+    {
+      "table": "auth.schema_migrations",
+      "passed": true
+    },
+    {
+      "table": "auth.scim_tokens",
+      "passed": true
+    },
+    {
+      "table": "auth.scim_users",
+      "passed": true
+    },
+    {
+      "table": "auth.sessions",
+      "passed": true
+    },
+    {
+      "table": "auth.sso_domains",
+      "passed": true
+    },
+    {
+      "table": "auth.sso_providers",
+      "passed": true
+    },
+    {
+      "table": "auth.users",
+      "passed": true
+    },
+    {
+      "table": "auth.webauthn_challenges",
+      "passed": true
+    },
+    {
+      "table": "auth.webauthn_credentials",
+      "passed": true
+    },
+    {
+      "table": "public.families",
+      "passed": true
+    },
+    {
+      "table": "public.family_memberships",
+      "passed": true
+    },
+    {
+      "table": "public.invites",
+      "passed": true
+    },
+    {
+      "table": "realtime.messages",
+      "passed": true
+    },
+    {
+      "table": "realtime.messages_2026_03_03",
+      "passed": true
+    },
+    {
+      "table": "realtime.messages_2026_03_04",
+      "passed": true
+    },
+    {
+      "table": "realtime.messages_2026_03_05",
+      "passed": true
+    },
+    {
+      "table": "realtime.messages_2026_03_06",
+      "passed": true
+    },
+    {
+      "table": "realtime.messages_2026_03_07",
+      "passed": true
+    },
+    {
+      "table": "realtime.messages_2026_03_08",
+      "passed": true
+    },
+    {
+      "table": "realtime.messages_2026_03_09",
+      "passed": true
+    },
+    {
+      "table": "realtime.schema_migrations",
+      "passed": true
+    },
+    {
+      "table": "realtime.subscription",
+      "passed": true
+    },
+    {
+      "table": "storage.bucket_lifecycle_states",
+      "passed": true
+    },
+    {
+      "table": "storage.buckets",
+      "passed": true
+    },
+    {
+      "table": "storage.buckets_analytics",
+      "passed": true
+    },
+    {
+      "table": "storage.buckets_vectors",
+      "passed": true
+    },
+    {
+      "table": "storage.lifecycle_abandoned_artifacts",
+      "passed": true
+    },
+    {
+      "table": "storage.migrations",
+      "passed": true
+    },
+    {
+      "table": "storage.objects",
+      "passed": true
+    },
+    {
+      "table": "storage.s3_multipart_uploads",
+      "passed": true
+    },
+    {
+      "table": "storage.s3_multipart_uploads_parts",
+      "passed": true
+    },
+    {
+      "table": "storage.vector_indexes",
+      "passed": true
+    },
+    {
+      "table": "vault.secrets",
+      "passed": true
+    }
+  ],
+  "security": {
+    "ledger": [
+      {
+        "sha256": "d07bb6261cdc08da38780a4cb8ea7af831469e4aa5fcc704072f095d9c92dbd3",
+        "version": "20261021000000_quarantine_legacy.sql"
+      },
+      {
+        "sha256": "22e8d5c74d7c6007a2fc77a9f485038ffa4522d0d58e34aae0f08757daf30632",
+        "version": "20261021000100_familyconnect_baseline.sql"
+      },
+      {
+        "sha256": "4472855f524d579cd19adbc339f9768f2e5dc27f463097237cda472411aa287c",
+        "version": "20261021000200_guardians_and_identity.sql"
+      },
+      {
+        "sha256": "9097e0f2c0782c67f8e747b425e8a7970e5b3f20e7d1d669161453fc80f720fc",
+        "version": "20261021000300_claim_review.sql"
+      },
+      {
+        "sha256": "aa89daa5f670130a95c87428cfa55c19de18925ba2712b5bbac7c6a7670bddc3",
+        "version": "20261021000400_per_network_reveal.sql"
+      },
+      {
+        "sha256": "17500e7945fc35b34b8cca3e4171de2c9a314fd3db4c71d622f50baf092e6dd2",
+        "version": "20261021000500_partnership_semantics.sql"
+      },
+      {
+        "sha256": "5c10453b2dd9ed901b6061e7256a1772a9b46469238571ed625d08c032122eb9",
+        "version": "20261021000600_guided_builder.sql"
+      },
+      {
+        "sha256": "92f4c86d1017e26be26dfd94b99287dc12108bde770bbc884f2809e5a04b2a27",
+        "version": "20261021000700_invitation_portrait_path.sql"
+      },
+      {
+        "sha256": "7a18f4244eecc42e600a24da20e1c41991e30630f9c516371697a782be518aac",
+        "version": "20261021000800_social.sql"
+      },
+      {
+        "sha256": "bf65703442ff83ae4424c43b4a5feea11e2a0061740b4eefaca25cf4e1fde7a1",
+        "version": "20261021000900_social_notification_guard.sql"
+      },
+      {
+        "sha256": "908f7f2f4f31e76bd717c729d054b7d0092b029024b0cef835d0ef75f98c0c34",
+        "version": "20261021001000_social_pagination.sql"
+      },
+      {
+        "sha256": "fd8f550f74d0181ecfa6793aa5a393b9993364da9095bfcdb819d91fc5d66fd5",
+        "version": "20261021001100_social_retention.sql"
+      },
+      {
+        "sha256": "63e7cf5388bfb94288039fd8840978ff5624d0c53ede014144b9859612f3e958",
+        "version": "20261021001200_storage_exact_path.sql"
+      },
+      {
+        "sha256": "fd9f51aab9d319aec7632d5534fb34fe060e3b2ce7344a12996a36c2cef9e691",
+        "version": "20261021001300_media_finalize_and_message_deletion.sql"
+      },
+      {
+        "sha256": "18c4aff74c5803db25c7b0f4678cc65397dcdc8c06920361954db0da6d2d7509",
+        "version": "20261021001400_family_businesses.sql"
+      },
+      {
+        "sha256": "288fac7f19b80ae2e564f229d163dabfff13756d71c08271fa3a4dd1507e3138",
+        "version": "20261021001500_business_private_projection.sql"
+      },
+      {
+        "sha256": "314afc0c9d70938c137d867270fd482adddb54448e56940ff998240a8791e012",
+        "version": "20261113000100_cost_controls.sql"
+      },
+      {
+        "sha256": "e18fd2341f7626fbf3f75cfc594b89dab760deb585168f4fe773135f50eea8c1",
+        "version": "20261114000100_durable_media_reservations.sql"
+      },
+      {
+        "sha256": "a378fe95e81bbcd5de455bf35ae8f35561951020abed1715fb0bc0b62f3c33e0",
+        "version": "20261116000100_message_revocation.sql"
+      },
+      {
+        "sha256": "e9cb37a6bfa30ba15f12e9addcddaa0bceb38dc6fa6e496bb4485738863ace12",
+        "version": "20261116000200_private_beta_admission.sql"
+      }
+    ],
+    "buckets": [
+      {
+        "id": "family-private",
+        "limit": 1500000,
+        "mimes": [
+          "image/webp"
+        ],
+        "public": false
+      }
+    ],
+    "admissions": 0,
+    "memberships": 0,
+    "family_tables": 38,
+    "anon_rpc_names": [
+      "fc_invitation_preview"
+    ],
+    "confirmed_users": 0,
+    "person_accounts": 0,
+    "legacy_api_access": 0,
+    "unpinned_definers": 0,
+    "unprotected_tables": 0,
+    "direct_storage_write": 0,
+    "worker_rpc_client_access": 0,
+    "notifications_publication": [
+      "familyconnect.notifications"
+    ]
+  }
+}

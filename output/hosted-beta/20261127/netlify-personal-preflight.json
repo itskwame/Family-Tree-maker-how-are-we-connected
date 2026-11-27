@@ -1,0 +1,99 @@
+{
+  "checkedAt": "2026-11-27T17:26:54.655499+00:00",
+  "site": {
+    "id": "b5106d51-ab19-4dca-b090-dbc0c791ef29",
+    "name": "howareweconnected",
+    "url": "https://howareweconnected.com",
+    "ssl_url": "https://howareweconnected.com",
+    "custom_domain": "howareweconnected.com",
+    "account_id": "6827bffe56b200c62e2ab615",
+    "account_slug": "itskwame",
+    "plan": "nf_team_dev",
+    "premium": false,
+    "published_deploy": {
+      "id": "695bc980d7f29b00080a8b97",
+      "locked": true,
+      "state": "ready",
+      "published_at": "2026-01-05T14:24:17.496Z"
+    },
+    "build_settings": {
+      "cmd": "",
+      "dir": "/",
+      "stop_builds": false,
+      "repo_url": "https://github.com/itskwame/Family-Tree-maker-how-are-we-connected"
+    },
+    "lock_fields": {}
+  },
+  "familyConnectPublicKeyAcceptedByIntendedProject": true,
+  "environment": [
+    {
+      "key": "VITE_FC_ANON_KEY",
+      "scopes": [
+        "builds",
+        "functions",
+        "post_processing",
+        "runtime"
+      ],
+      "values": [
+        {
+          "context": "all",
+          "context_parameter": null,
+          "present": true,
+          "publishableFormat": true
+        }
+      ]
+    },
+    {
+      "key": "VITE_FC_URL",
+      "scopes": [
+        "builds",
+        "functions",
+        "post_processing",
+        "runtime"
+      ],
+      "values": [
+        {
+          "context": "all",
+          "context_parameter": null,
+          "present": true,
+          "matchesSupabase": true
+        }
+      ]
+    },
+    {
+      "key": "VITE_SUPABASE_ANON_KEY",
+      "scopes": [
+        "builds",
+        "functions",
+        "post_processing",
+        "runtime"
+      ],
+      "values": [
+        {
+          "context": "all",
+          "context_parameter": null,
+          "present": true,
+          "role": "anon",
+          "projectMatches": false
+        }
+      ]
+    },
+    {
+      "key": "VITE_SUPABASE_URL",
+      "scopes": [
+        "builds",
+        "functions",
+        "post_processing",
+        "runtime"
+      ],
+      "values": [
+        {
+          "context": "all",
+          "context_parameter": null,
+          "present": true,
+          "matchesSupabase": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-27T15:59:02.922Z",
+  "capture": "C:\\Users\\kwame\\AppData\\Local\\FamilyConnect\\Recovery\\jmsntxwkaneluqgnzzim\\capture-2026-11-27T15-24-42-972Z",
+  "passed": true,
+  "restoreChecks": 21,
+  "tables": 51,
+  "authUsers": 2,
+  "authIdentities": 2,
+  "originalAuthRowsMatchNovember17": true,
+  "storageObjects": 0,
+  "addedStorageIndexIncluded": true,
+  "settingsExports": 7,
+  "sealedFiles": 91,
+  "allSealedHashesMatch": true,
+  "databaseSha256": "30dd9855295c0bab0da0f41b9a2f070d3dc0a9037415ef085e675c9da7179b29",
+  "sealSha256": "35d13d6907f2ed2bb76f50243b84c9530ca167df578b46cf0f07320817da72eb",
+  "offMachineCopyVerified": false,
+  "cutoverTests": 7,
+  "hostedWrites": false
+}

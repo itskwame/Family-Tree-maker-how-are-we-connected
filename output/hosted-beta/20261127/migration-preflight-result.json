@@ -1,0 +1,40 @@
+{
+  "at": "2026-11-27T16:54:44.800Z",
+  "stage": "preflight",
+  "project": "jmsntxwkaneluqgnzzim",
+  "passed": true,
+  "integrity": {
+    "sealedFiles": 91,
+    "migrations": 20,
+    "reviewedFiles": 39
+  },
+  "checks": {
+    "roles": true,
+    "tables": true,
+    "columns": true,
+    "indexes": true,
+    "schemas": true,
+    "version": true,
+    "policies": true,
+    "triggers": true,
+    "functions": true,
+    "sequences": true,
+    "auth_users": true,
+    "extensions": true,
+    "constraints": true,
+    "memberships": true,
+    "default_grants": true,
+    "auth_identities": true,
+    "storage_buckets": true,
+    "auth_fingerprint": true,
+    "publication_tables": true,
+    "storage_object_count": true,
+    "all_original_row_fingerprints": true,
+    "no_installed_schema": true
+  },
+  "authUsers": 2,
+  "authIdentities": 2,
+  "tables": 51,
+  "tls": "verify-full",
+  "hostedWrites": false
+}

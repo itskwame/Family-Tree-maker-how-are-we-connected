@@ -1,0 +1,9 @@
+{
+  "attempts": 1,
+  "status": 422,
+  "accepted": false,
+  "error": "signup_disabled",
+  "confirmationSentAt": null,
+  "email": "kwameowhite@gmail.com",
+  "retryAttempted": false
+}

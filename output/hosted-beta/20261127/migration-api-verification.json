@@ -1,0 +1,40 @@
+{
+  "at": "2026-11-27T17:00:07.992918+00:00",
+  "project": "jmsntxwkaneluqgnzzim",
+  "passed": true,
+  "checks": {
+    "tables_matches_rehearsal": true,
+    "functions_matches_rehearsal": true,
+    "storage_policies_matches_rehearsal": true,
+    "legacy_table_denied": true,
+    "snapshot_denied": true,
+    "invalid_invitation_safe": true
+  },
+  "catalogCounts": {
+    "tables": 38,
+    "functions": 46,
+    "storage_policies": 2
+  },
+  "requests": [
+    {
+      "check": "legacy_table_denied",
+      "status": 401,
+      "passed": true,
+      "errorCode": "42501"
+    },
+    {
+      "check": "snapshot_denied",
+      "status": 401,
+      "passed": true,
+      "errorCode": "42501"
+    },
+    {
+      "check": "invalid_invitation_safe",
+      "status": 200,
+      "passed": true,
+      "errorCode": null
+    }
+  ],
+  "hostedWrites": false,
+  "authenticationEmailsSent": false
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-27T16:52:18.849241+00:00",
+  "stage": "pre",
+  "project": "jmsntxwkaneluqgnzzim",
+  "passed": true,
+  "checks": {
+    "target_id_matches": true,
+    "project_healthy": true,
+    "provider_operational": true,
+    "auth_configuration_unchanged": true,
+    "api_configuration_unchanged": true,
+    "runtime_permissions_unchanged": true,
+    "no_deployed_edge_functions": true,
+    "smtp_password_still_configured": true,
+    "family_schema_not_directly_exposed": true
+  },
+  "siteUrl": "http://localhost:3000",
+  "redirectAllowlist": "https://howareweconnected.com/phase6.html",
+  "emailConfirmationRequired": true,
+  "exposedSchemas": "public,graphql_public",
+  "hostedWrites": false
+}

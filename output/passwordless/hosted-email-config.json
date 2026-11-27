@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-15T01:07:12.443452+00:00",
+  "checkedAt": "2026-11-27T14:34:46.673733+00:00",
   "method": "GET config/auth only",
-  "custom_smtp_configured": false,
+  "custom_smtp_configured": true,
   "site_url": "http://localhost:3000",
-  "uri_allow_list": "",
-  "smtp_port": null,
+  "uri_allow_list": "https://howareweconnected.com/phase6.html",
+  "smtp_port": "465",
   "mailer_autoconfirm": false,
-  "rate_limit_email_sent": 2
+  "rate_limit_email_sent": 30
 }

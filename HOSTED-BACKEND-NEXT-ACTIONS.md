@@ -1,4 +1,10 @@
+Current result: [draft deployed; email confirmation follow-up pending](HOSTED-PERSONAL-DEPLOYMENT-RESULT.md).
+
+Current personal-testing approval: [reviewed draft, Auth, founder account and email request](HOSTED-PERSONAL-DEPLOYMENT-REQUEST.md). This supersedes older redirect-retention, account-selection and Netlify-access notes below.
+
 # FamilyConnect private beta backend — 2026-11-16
+
+**November 27 current status:** the 20 hosted migrations are applied and verified, with both existing accounts and original data preserved. See [migration result and next approval scopes](HOSTED-MIGRATION-RESULT-20261127.md). Remaining work concerns controlled draft deployment, Auth configuration, explicit owner onboarding and later hosted photo processing. The preparation blockers and unapproved-migration status below are historical.
 
 Latest critical-blocker work: [20-migration security review](HOSTED-CRITICAL-BETA-REVIEW.md) and [operator recovery runbook](HOSTED-RECOVERY-RUNBOOK.md). Historical findings below are retained; use the linked review for current local test status. Hosted changes remain unapproved.
 

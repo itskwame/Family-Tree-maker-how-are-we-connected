@@ -1,0 +1,14 @@
+{
+  "productionLocked": true,
+  "productionUnchanged": true,
+  "checks": {
+    "snapshot_denied": true,
+    "self_admission_denied": true,
+    "found_network_denied": true,
+    "invalid_invitation_empty": true
+  },
+  "rls": {
+    "tables": 38,
+    "rls_tables": 38
+  }
+}

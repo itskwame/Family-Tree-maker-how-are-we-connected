@@ -1,0 +1,21 @@
+// Local integrity verification only. No database, network, or deployment calls.
+import {readFileSync, writeFileSync, mkdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+import {migrationTransaction} from './hosted-migration-sql.mjs';
+const root='output/hosted-beta/final';
+const hash=x=>createHash('sha256').update(x).digest('hex');
+const review=JSON.parse(readFileSync(`${root}/review-manifest.json`));
+const rehearsal=JSON.parse(readFileSync(`${root}/rehearsal-results.json`));
+const files=review.files.map(x=>({...x,actual:hash(readFileSync(x.file))}));
+assert(files.every(x=>x.sha256===x.actual),'Review artifact changed');
+const candidates=rehearsal.candidates.map(x=>({...x,sql:readFileSync(x.file,'utf8')}));
+assert.equal(candidates.length,20);
+for(const c of candidates)assert.equal(hash(c.sql),c.sha256,c.file);
+const generated=migrationTransaction(candidates);
+assert.equal(generated,readFileSync(`${root}/reviewed-transaction.sql`,'utf8'));
+assert.equal(hash(generated),'a165f5b51208d64fc61b761505af2f8b09603fad26aac3ae4f3c539d5a6b4390');
+const out='output/hosted-beta/20261127';mkdirSync(out,{recursive:true});
+const result={checkedAt:new Date().toISOString(),project:review.target,hostedChanges:false,reviewFiles:files.length,allReviewHashesMatch:true,migrationCount:candidates.length,orderMatchesRehearsal:true,generatedTransactionMatches:true,transactionFile:`${root}/reviewed-transaction.sql`,transactionSha256:hash(generated),priorRehearsalChecks:rehearsal.checks.length,priorRehearsalPassed:rehearsal.checks.every(x=>x.passed),candidates:rehearsal.candidates};
+writeFileSync(`${out}/approval-integrity.json`,JSON.stringify(result,null,2)+'\n');
+console.log(JSON.stringify({...result,candidates:undefined},null,2));

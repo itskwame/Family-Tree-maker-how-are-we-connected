@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-11-27T17:17:50.168670+00:00",
+  "approvedEmail": "kwameowhite@gmail.com",
+  "accountMatch": {
+    "total_accounts": 2,
+    "matched_accounts": 0,
+    "confirmed": null
+  },
+  "projectRef": "jmsntxwkaneluqgnzzim",
+  "publicKeyRoleAndProjectVerified": true,
+  "publicAuthSettingsStatus": 200,
+  "auth": {
+    "site_url": "http://localhost:3000",
+    "uri_allow_list": "https://howareweconnected.com/phase6.html",
+    "disable_signup": false,
+    "mailer_autoconfirm": false,
+    "smtp_host": "smtp.resend.com",
+    "smtp_port": "465",
+    "smtp_admin_email": "noreply@mail.howareweconnected.com"
+  },
+  "deployed": false,
+  "emailSent": false
+}

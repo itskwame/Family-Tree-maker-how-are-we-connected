@@ -1,0 +1,14 @@
+[
+  {
+    "width": 1280,
+    "passed": true,
+    "hostedPage": true,
+    "noAuthRequestSent": true
+  },
+  {
+    "width": 390,
+    "passed": true,
+    "hostedPage": true,
+    "noAuthRequestSent": true
+  }
+]

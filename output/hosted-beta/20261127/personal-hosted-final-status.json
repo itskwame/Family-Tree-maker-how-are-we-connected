@@ -1,0 +1,20 @@
+{
+  "productionLocked": true,
+  "productionUnchanged": true,
+  "original_users_unchanged": true,
+  "original_identities_unchanged": true,
+  "auth": {
+    "site_url": "https://familyconnect-test--howareweconnected.netlify.app",
+    "uri_allow_list": "https://familyconnect-test--howareweconnected.netlify.app/phase6.html",
+    "disable_signup": true,
+    "mailer_autoconfirm": false
+  },
+  "founder": {
+    "email_verified": true,
+    "effective_access": true,
+    "can_found": true,
+    "network_created": false,
+    "total_accounts": 3
+  },
+  "checkedAt": "2026-11-27T17:49:19.805276+00:00"
+}

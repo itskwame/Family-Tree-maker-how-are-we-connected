@@ -1,0 +1,7 @@
+{
+  "separateAccountCreated": true,
+  "emailConfirmed": false,
+  "effectiveFounderAccess": false,
+  "admissionRequiresVerifiedEmail": true,
+  "emailSent": false
+}

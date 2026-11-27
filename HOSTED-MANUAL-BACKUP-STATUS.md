@@ -1,5 +1,7 @@
 # Hosted manual recovery: database recovery proven
 
+November 27 refresh: a new source capture `capture-2026-11-27T15-24-42-972Z` passed all 21 check entries across 51 restored tables. Both original Auth accounts/identities remain preserved. The new Storage index and current SMTP/settings were captured. See [current backup summary](output/hosted-beta/20261127/refreshed-backup.json), [encrypted OneDrive instructions](HOSTED-ENCRYPTED-COPY-INSTRUCTIONS.md), and [cutover approval request](HOSTED-MIGRATION-EXECUTION-REQUEST.md). The November 17 capture below remains retained unchanged; its prose count of 22 was a counting error (the sealed verifier contains 21 entries). Off-machine copy is still pending owner completion.
+
 2026-11-16 America/New_York (capture 2026-11-17 UTC). Project `jmsntxwkaneluqgnzzim`, Free plan. The saved credential authenticated successfully using TLS `verify-full`. A real hosted PostgreSQL backup was restored into a fresh, isolated local PostgreSQL 17.6 database. **All 22 verification checks passed across 51 tables.** No hosted database/settings changes, password resets, deployments, invitations, paid services or development-database changes were made.
 
 ## Evidence

@@ -1,0 +1,42 @@
+{
+  "at": "2026-11-27T15:50:46.851Z",
+  "passed": true,
+  "scope": "offline cutover-envelope tests only",
+  "network": "none",
+  "ports": 0,
+  "checks": [
+    {
+      "name": "Guarded 20-migration transaction succeeds as original postgres role",
+      "passed": true
+    },
+    {
+      "name": "All 20 ledger entries committed after preservation/security checks",
+      "passed": true
+    },
+    {
+      "name": "Forced preservation mismatch rolls back all migrations and ledger",
+      "passed": true
+    },
+    {
+      "name": "Rollback retains original 51-table data fingerprints",
+      "passed": true
+    },
+    {
+      "name": "Concurrent Auth, legacy and Storage writes blocked by server-side locks",
+      "passed": true
+    },
+    {
+      "name": "Rollback releases freeze without persistent permission changes",
+      "passed": true
+    },
+    {
+      "name": "Reexecution refuses already-installed schema/ledger",
+      "passed": true
+    }
+  ],
+  "databases": {
+    "success": "cutover_1795794624640_success",
+    "failure": "cutover_1795794624640_failure",
+    "freeze": "cutover_1795794624640_freeze"
+  }
+}

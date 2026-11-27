@@ -1,0 +1,182 @@
+{
+  "checkedAt": "2026-11-27T14:53:18.905535+00:00",
+  "projectRef": "jmsntxwkaneluqgnzzim",
+  "scope": "GET and read-only SQL; no emails, migration, deployment or hosted writes",
+  "auth": {
+    "status": 200,
+    "site_url": "http://localhost:3000",
+    "uri_allow_list": "https://howareweconnected.com/phase6.html",
+    "smtp_host": "smtp.resend.com",
+    "smtp_port": "465",
+    "smtp_admin_email": "noreply@mail.howareweconnected.com",
+    "smtp_sender_name": "FamilyConnect",
+    "smtp_max_frequency": 60,
+    "rate_limit_email_sent": 30,
+    "disable_signup": false,
+    "mailer_autoconfirm": false,
+    "security_captcha_enabled": false,
+    "smtp_user_is_resend": true,
+    "smtp_password_field_present": true,
+    "email_templates": {
+      "mailer_templates_confirmation_content": {
+        "uses_confirmation_url": true,
+        "uses_site_url": false,
+        "uses_redirect_to": false
+      },
+      "mailer_templates_email_change_content": {
+        "uses_confirmation_url": true,
+        "uses_site_url": false,
+        "uses_redirect_to": false
+      },
+      "mailer_templates_invite_content": {
+        "uses_confirmation_url": true,
+        "uses_site_url": true,
+        "uses_redirect_to": false
+      },
+      "mailer_templates_magic_link_content": {
+        "uses_confirmation_url": true,
+        "uses_site_url": false,
+        "uses_redirect_to": false
+      },
+      "mailer_templates_reauthentication_content": {
+        "uses_confirmation_url": false,
+        "uses_site_url": false,
+        "uses_redirect_to": false
+      },
+      "mailer_templates_recovery_content": {
+        "uses_confirmation_url": true,
+        "uses_site_url": false,
+        "uses_redirect_to": false
+      },
+      "mailer_templates_password_changed_notification_content": {
+        "uses_confirmation_url": false,
+        "uses_site_url": false,
+        "uses_redirect_to": false
+      },
+      "mailer_templates_email_changed_notification_content": {
+        "uses_confirmation_url": false,
+        "uses_site_url": false,
+        "uses_redirect_to": false
+      },
+      "mailer_templates_phone_changed_notification_content": {
+        "uses_confirmation_url": false,
+        "uses_site_url": false,
+        "uses_redirect_to": false
+      },
+      "mailer_templates_mfa_factor_enrolled_notification_content": {
+        "uses_confirmation_url": false,
+        "uses_site_url": false,
+        "uses_redirect_to": false
+      },
+      "mailer_templates_mfa_factor_unenrolled_notification_content": {
+        "uses_confirmation_url": false,
+        "uses_site_url": false,
+        "uses_redirect_to": false
+      },
+      "mailer_templates_identity_linked_notification_content": {
+        "uses_confirmation_url": false,
+        "uses_site_url": false,
+        "uses_redirect_to": false
+      },
+      "mailer_templates_identity_unlinked_notification_content": {
+        "uses_confirmation_url": false,
+        "uses_site_url": false,
+        "uses_redirect_to": false
+      }
+    }
+  },
+  "api": {
+    "status": 200,
+    "db_schema": "public,graphql_public",
+    "db_extra_search_path": "public, extensions",
+    "max_rows": 1000
+  },
+  "project": {
+    "statusCode": 200,
+    "id": "jmsntxwkaneluqgnzzim",
+    "name": "Family Connect",
+    "region": "us-east-1",
+    "status": "ACTIVE_HEALTHY"
+  },
+  "connection": {
+    "url": "https://jmsntxwkaneluqgnzzim.supabase.co",
+    "public_key_available": true,
+    "key_role": "anon",
+    "key_project_matches": true,
+    "key_expires_at": 2088053558,
+    "auth_settings_status": 200,
+    "rest_root_status": 401,
+    "rest_root_error": {
+      "message": "Invalid API key"
+    },
+    "rpc_paths": [],
+    "legacy_read_status": 200,
+    "rest_root_uncached_status": 401,
+    "rest_root_uncached_error": {
+      "message": "Invalid API key"
+    }
+  },
+  "recovery": {
+    "capture": "capture-2026-11-17T02-10-14-640Z",
+    "passed": true,
+    "tables": 51,
+    "checks": 21,
+    "sealed_files": 16,
+    "all_sealed_hashes_match": true
+  },
+  "database": {
+    "status": 201,
+    "invites": 0,
+    "accounts": 2,
+    "families": 0,
+    "readonly": "on",
+    "identities": 2,
+    "storage_buckets": 0,
+    "storage_objects": 0,
+    "confirmed_accounts": 0,
+    "family_memberships": 0,
+    "migration_ledger_exists": false,
+    "familyconnect_schema_exists": false,
+    "whole_auth_rows_match_verified_backup": true
+  },
+  "catalog_comparison": {
+    "status": 201,
+    "matches_backup": {
+      "schemas": true,
+      "constraints": true,
+      "indexes": false,
+      "triggers": true,
+      "tables": true,
+      "columns": true,
+      "policies": true,
+      "functions": true,
+      "default_grants": true,
+      "extensions": true,
+      "publication_tables": true
+    },
+    "index_differences": [
+      {
+        "before": null,
+        "after": {
+          "indexdef": "CREATE INDEX idx_multipart_uploads_parts_upload_part ON storage.s3_multipart_uploads_parts USING btree (upload_id, part_number)",
+          "indexname": "idx_multipart_uploads_parts_upload_part",
+          "tablename": "s3_multipart_uploads_parts",
+          "schemaname": "storage",
+          "tablespace": null
+        }
+      }
+    ]
+  },
+  "local_env": [
+    {
+      "file": ".env",
+      "urls": {
+        "VITE_SUPABASE_URL": "https://jmsntxwkaneluqgnzzim.supabase.co"
+      }
+    },
+    {
+      "file": ".env.phase6.local",
+      "urls": {}
+    }
+  ]
+}

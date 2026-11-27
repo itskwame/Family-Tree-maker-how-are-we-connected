@@ -1,5 +1,11 @@
 # Final hosted migration approval package
 
+**Current outcome: hosted migration completed November 27, 2026.** The exact approved guarded transaction committed all 20 unchanged migrations; account/data/security verification passed. See [execution results](HOSTED-MIGRATION-RESULT-20261127.md). Earlier preparation-only statements below are retained as historical review context, not current execution status.
+
+Current execution review: [November 27 migration-only request](HOSTED-MIGRATION-EXECUTION-REQUEST.md). All 20 source hashes and this original transaction remain unchanged. A separately hashed, offline-tested envelope now supplies the temporary write freeze and pre-commit checks; explicit approval must name that envelope. No hosted execution has occurred.
+
+November 27 update: see [personal hosted testing approval review](HOSTED-PERSONAL-TEST-APPROVAL.md) for live SMTP/API/account checks, the proposed separate HTTPS draft URL, unchanged 20-file SQL integrity, owner-confirmed absence of legacy consumers, and remaining recovery/cutover gates. The frozen transaction below has not changed and has not been executed.
+
 Prepared 2026-11-17, America/New_York. Target **jmsntxwkaneluqgnzzim**. Preparation only: no hosted queries, writes, migrations, deployments, emails or paid features in this review. Historical readiness documents contain superseded recovery blockers; this package and HOSTED-MANUAL-BACKUP-STATUS.md give the current recovery status.
 
 ## Decision and immediate next action
