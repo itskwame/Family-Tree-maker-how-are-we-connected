@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-27T21:50:38.084Z",
+  "at": "2026-11-27T22:05:33.879Z",
   "snapshotMatched": true,
   "originalTablesPreserved": 88,
   "authAccountsPreserved": true,
@@ -18,9 +18,13 @@
     {
       "file": "20261127000300_onboarding_measurement.sql",
       "sha256": "5a12ba4be327fe77f3034ac2f25a3baee49df9ac73f26aef768fb063a1ab4b03"
+    },
+    {
+      "file": "20261127000400_independent_invitation_review.sql",
+      "sha256": "0ff977023158655d00e78f8040c88d10a6ec8dc5c7444b11852037825ac24343"
     }
   ],
-  "transactionSha256": "24bb68193cfddc3d33a672dea47f35bc2380b8bf45601f3ec3af7eb5ca256c74",
+  "transactionSha256": "e40bd45c81395e283a3dfa8aacdce835c7a112ae37a5b6aea3394fb06da1f47c",
   "rlsTables": 45,
   "hostedWrites": false
 }

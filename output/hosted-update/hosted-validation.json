@@ -1,0 +1,43 @@
+{
+  "at": "2026-11-28T04:24:08.819Z",
+  "checks": [
+    {
+      "name": "Existing verified founder session established without email or new account",
+      "passed": true
+    },
+    {
+      "name": "Anonymous family snapshot denied and invalid group link reveals nothing",
+      "passed": true
+    },
+    {
+      "name": "Existing founder and Eric records remain visible without duplication",
+      "passed": true
+    },
+    {
+      "name": "Live signed-in desktop and mobile Home/sharing verified without generating invitations",
+      "passed": true
+    }
+  ],
+  "browserChecks": [
+    {
+      "width": 1280,
+      "home": true,
+      "sharing": true,
+      "pageErrors": [],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "home": true,
+      "sharing": true,
+      "pageErrors": [],
+      "overflow": false
+    }
+  ],
+  "photo": {
+    "evidence": "hosted-photo-validation.json"
+  },
+  "newAccounts": 0,
+  "emailsSent": 0,
+  "invitationsSent": 0
+}

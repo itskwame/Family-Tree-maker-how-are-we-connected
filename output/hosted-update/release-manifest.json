@@ -1,0 +1,110 @@
+{
+  "preparedAt": "2026-11-27T22:08:13.535Z",
+  "siteId": "b5106d51-ab19-4dca-b090-dbc0c791ef29",
+  "alias": "familyconnect-test",
+  "url": "https://familyconnect-test--howareweconnected.netlify.app/phase6.html",
+  "project": "jmsntxwkaneluqgnzzim",
+  "migrationTransactionSha256": "e40bd45c81395e283a3dfa8aacdce835c7a112ae37a5b6aea3394fb06da1f47c",
+  "migrations": [
+    {
+      "file": "20261127000100_growth_engagement.sql",
+      "sha256": "e072a786d14541c6b23049f9f8acd2cb79f6be7bb52ea3b4d6608059346618c0"
+    },
+    {
+      "file": "20261127000200_growth_guidance.sql",
+      "sha256": "e1ed9f9056d5e9ae864cd246e8a9e9e24aa0bc939d27b565be8536cbfefdb0e3"
+    },
+    {
+      "file": "20261127000300_onboarding_measurement.sql",
+      "sha256": "5a12ba4be327fe77f3034ac2f25a3baee49df9ac73f26aef768fb063a1ab4b03"
+    },
+    {
+      "file": "20261127000400_independent_invitation_review.sql",
+      "sha256": "0ff977023158655d00e78f8040c88d10a6ec8dc5c7444b11852037825ac24343"
+    }
+  ],
+  "websiteFiles": [
+    {
+      "file": "_headers",
+      "sha256": "6487393955d6c9e430042a35f5a4c3cf5296c0b5f9aaed9c88b25430f8d12db6",
+      "bytes": 163
+    },
+    {
+      "file": "_redirects",
+      "sha256": "f90462d57211eedaef87f9bf9eb14eba17383c0a07e65c36c7ab33ee7d01d5cb",
+      "bytes": 60
+    },
+    {
+      "file": "assets/elk-worker.min-CA_rswGg.js",
+      "sha256": "30c1f1db1d6e769b4e1206c46af92f0dd545845e1990badabc545bf46b2df217",
+      "bytes": 1433740
+    },
+    {
+      "file": "assets/elk.bundled-rAhhgNZn.js",
+      "sha256": "ad917ddb12cf44e678cbe39a7111b668190ba08079955e232da657c92f91435d",
+      "bytes": 1441096
+    },
+    {
+      "file": "assets/layout.worker-D-i2Hz87.js",
+      "sha256": "8595d1ad0d82242b38c8538b72b88133381741f70d4553362e16889a6d8d80b1",
+      "bytes": 10396
+    },
+    {
+      "file": "assets/phase6-BgdEVJse.css",
+      "sha256": "00b8149d64c60f0cc79fabe212881039869d422b771ea4d8a3b905f0ff1736f2",
+      "bytes": 20332
+    },
+    {
+      "file": "assets/phase6-CXRNWskz.js",
+      "sha256": "45a92728bef75e021da2337bf1971f8a8e4b8d5c2bf561305cec79f225587058",
+      "bytes": 425549
+    },
+    {
+      "file": "index.html",
+      "sha256": "39d40fe044eb5c19f9cced9f331603e4aa3b12b8d487a38e3480e856dcb06b46",
+      "bytes": 382
+    },
+    {
+      "file": "phase6.html",
+      "sha256": "39d40fe044eb5c19f9cced9f331603e4aa3b12b8d487a38e3480e856dcb06b46",
+      "bytes": 382
+    },
+    {
+      "file": "release-manifest.json",
+      "sha256": "40a73fece960671b45575cae534c2833e91ebafc46b4efd59cdadec342c67f62",
+      "bytes": 165
+    }
+  ],
+  "websiteManifestSha256": "e4fa4c38979a6ef63b7880d9e6834b08f1649a12775beb001baf151f886c1b32",
+  "uploadFunctionSha256": "77e34fb4d1349f6ca30d83a40db55f3df7fd086a16303eda37a3e117aa09145b",
+  "functionSourceFiles": [
+    {
+      "file": "server/media-handler.mjs",
+      "sha256": "20f43125b7e1bcab734b608bd99f9e7bd372c4502ef7415383ba786a62e818bf"
+    },
+    {
+      "file": "scripts/image-policy.mjs",
+      "sha256": "83e3e1a933ac45991db3c5b610e9b607d25d6c02c1269a28507f426fe9942b5a"
+    },
+    {
+      "file": "deployment/netlify/functions/upload.mjs",
+      "sha256": "6596b7d848e970b44cdb429aa4b1972b71ca54288e9f22ae332a0a5491b892b2"
+    }
+  ],
+  "functionsIncluded": [
+    "upload"
+  ],
+  "maintenanceIncluded": false,
+  "digestIncluded": false,
+  "productionPublishingLocked": true,
+  "hostedChanges": false,
+  "emailsSent": 0,
+  "proposedReviewer": "ewhite1335@gmail.com",
+  "pending": [
+    "Approval for guarded migration and draft-only deployment",
+    "Function-only server configuration and hosted photo smoke test",
+    "Reviewer account creation, one confirmation email, verification and explicit administrator appointment",
+    "Approved recipient list before sending any beta invitations",
+    "Additional local photo-browser transport test was declined; physical-device checks remain pending"
+  ]
+}

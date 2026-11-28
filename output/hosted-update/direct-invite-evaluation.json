@@ -1,0 +1,12 @@
+{
+  "localOnly": true,
+  "signupDisabled": true,
+  "operatorInviteWorks": true,
+  "confirmationEmails": 1,
+  "emailVerifiedByOneLink": true,
+  "automaticPlatformAdmission": false,
+  "automaticFamilyMembership": false,
+  "automaticProfileClaim": false,
+  "realEmailsSent": 0,
+  "hostedChanges": false
+}

@@ -1,0 +1,11 @@
+{
+  "stage": "preflight",
+  "at": "2026-11-28T03:53:19.934Z",
+  "passed": true,
+  "role": "postgres",
+  "accounts": 3,
+  "ledger": 20,
+  "rls": 38,
+  "backupVerified": true,
+  "approvedHash": "e40bd45c81395e283a3dfa8aacdce835c7a112ae37a5b6aea3394fb06da1f47c"
+}

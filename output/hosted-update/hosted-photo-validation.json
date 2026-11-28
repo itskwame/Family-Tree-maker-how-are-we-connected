@@ -1,0 +1,35 @@
+{
+  "checks": [
+    {
+      "name": "Existing verified founder session established without email or new account",
+      "passed": true
+    },
+    {
+      "name": "Anonymous family snapshot denied and invalid group link reveals nothing",
+      "passed": true
+    },
+    {
+      "name": "Existing founder and Eric records remain visible without duplication",
+      "passed": true
+    },
+    {
+      "name": "Deployed upload handler rejects unauthenticated and wrong-origin requests",
+      "passed": true
+    },
+    {
+      "name": "Live Linux handler compresses, strips EXIF, privately stores and authorizes founder download",
+      "passed": true
+    },
+    {
+      "name": "Anonymous private-photo read and direct client storage upload denied",
+      "passed": true
+    }
+  ],
+  "cleanup": {
+    "at": "2026-11-28T04:22:57.191Z",
+    "temporaryPhotoRemoved": true,
+    "temporaryPostRemoved": true,
+    "onlyTestSessionSignedOut": true
+  },
+  "note": "Photo checks completed before the independent browser selector timeout; photo work is not repeated."
+}

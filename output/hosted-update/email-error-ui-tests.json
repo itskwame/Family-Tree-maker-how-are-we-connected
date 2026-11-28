@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "width": 1280,
+      "rejectionShown": true,
+      "noSuccessMessage": true,
+      "realRequests": 0
+    },
+    {
+      "width": 390,
+      "rejectionShown": true,
+      "noSuccessMessage": true,
+      "realRequests": 0
+    }
+  ]
+}

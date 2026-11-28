@@ -1,0 +1,7 @@
+{
+  "recipientSelfApprovalDenied": true,
+  "historicalSelfApprovalCannotBeConsumed": true,
+  "revokedReviewerDenied": true,
+  "independentReviewAccepted": true,
+  "hostedWrites": false
+}

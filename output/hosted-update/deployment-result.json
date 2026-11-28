@@ -1,0 +1,9 @@
+{
+  "deploy_id": "6b0a51c3d3fb0ec02628dab2",
+  "deploy_url": "https://familyconnect-test--howareweconnected.netlify.app",
+  "url": "https://familyconnect-test--howareweconnected.netlify.app",
+  "state": "ready",
+  "functionSecretsScope": "this deployment, functions only",
+  "productionLocked": true,
+  "emailsSent": 0
+}

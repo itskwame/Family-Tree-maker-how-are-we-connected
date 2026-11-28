@@ -1,0 +1,17 @@
+{
+  "checks": [
+    {
+      "width": 1280,
+      "sourceBytes": 5891895,
+      "preparedBytes": 1292016,
+      "rejectedOver8MiB": true
+    },
+    {
+      "width": 390,
+      "sourceBytes": 5891895,
+      "preparedBytes": 1292016,
+      "rejectedOver8MiB": true
+    }
+  ],
+  "hostedUploads": 0
+}

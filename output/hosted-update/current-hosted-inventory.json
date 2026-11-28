@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-27T20:12:32.514666+00:00",
+  "checkedAt": "2026-11-28T05:45:03.244812+00:00",
   "project": "jmsntxwkaneluqgnzzim",
   "inventory": {
     "posts": 0,
@@ -9,13 +9,18 @@
     "networks": 1,
     "readonly": "on",
     "proposals": 1,
-    "rls_tables": 38,
+    "rls_tables": 45,
     "invitations": 1,
     "memberships": 1,
     "administrators": 1,
-    "migration_count": 20,
-    "growth_installed": false,
+    "migration_count": 24,
+    "growth_installed": true,
     "verified_approved_accounts": 1
+  },
+  "proposedReviewer": {
+    "email": "ewhite1335@gmail.com",
+    "matching_accounts": 0,
+    "verified": false
   },
   "auth": {
     "site_url": "https://familyconnect-test--howareweconnected.netlify.app",

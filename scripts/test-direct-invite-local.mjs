@@ -1,0 +1,16 @@
+// Evaluate one-email onboarding only against guarded localhost + Mailpit.
+import assert from 'node:assert/strict';import {spawnSync} from 'node:child_process';import {writeFileSync,unlinkSync} from 'node:fs';import {cfg,admin,sql} from './beta-final-local.mjs';
+const run=args=>{const r=spawnSync('docker',args,{encoding:'utf8'});assert.equal(r.status,0,'Local Docker operation failed');return r.stdout};
+const original=JSON.parse(run(['inspect','supabase_auth_fc-beta-final1']))[0],name='fc-direct-invite-'+Date.now(),file='output/growth-local/private/direct-invite.env';
+const env=original.Config.Env.filter(s=>!s.startsWith('GOTRUE_DISABLE_SIGNUP=')).concat('GOTRUE_DISABLE_SIGNUP=true');assert(env.includes('GOTRUE_SMTP_HOST=supabase_inbucket_fc-beta-final1'));
+writeFileSync(file,env.join('\n'));let started=false;
+try{run(['run','-d','--name',name,'--network',Object.keys(original.NetworkSettings.Networks)[0],'-p','127.0.0.1:60499:9999','--env-file',file,original.Config.Image]);started=true;unlinkSync(file);const base='http://127.0.0.1:60499';
+for(let n=0;n<30;n++){try{if((await fetch(base+'/health')).ok)break}catch{}await new Promise(r=>setTimeout(r,300))}
+const email=`one-email-${Date.now()}@example.test`;assert.equal(sql(`select count(*) from auth.users where email='${email}'`),'0');
+const invited=await fetch(base+'/invite',{method:'POST',headers:{Authorization:'Bearer '+cfg.SERVICE_ROLE_KEY,'Content-Type':'application/json'},body:JSON.stringify({email})});assert.equal(invited.status,200);const user=await invited.json();assert(!user.email_confirmed_at);
+assert.equal(new URL(cfg.INBUCKET_URL).hostname,'127.0.0.1');let mail;
+for(let n=0;n<25;n++){mail=await (await fetch(cfg.INBUCKET_URL+'/api/v1/search?query='+encodeURIComponent('to:'+email))).json();if(mail.messages?.length)break;await new Promise(r=>setTimeout(r,200))}
+assert.equal(mail.messages.length,1);const content=await (await fetch(cfg.INBUCKET_URL+'/api/v1/message/'+mail.messages[0].ID)).json();const url=new URL((content.Text||content.HTML).match(/https?:\/\/[^\s<>"']+\/auth\/v1\/verify\?[^\s<>"']+/)[0].replaceAll('&amp;','&'));assert.equal(url.origin,cfg.API_URL);assert.equal(url.searchParams.get('type'),'invite');
+assert.equal((await fetch(url,{redirect:'manual'})).status,303);const confirmed=await admin.auth.admin.getUserById(user.id);assert.ifError(confirmed.error);assert(confirmed.data.user.email_confirmed_at);assert.equal(sql(`select familyconnect.beta_active('${user.id}')`),'f');assert.equal(sql(`select count(*) from familyconnect.memberships where user_id='${user.id}'`),'0');assert.equal(sql(`select count(*) from familyconnect.person_accounts where user_id='${user.id}'`),'0');
+writeFileSync('output/hosted-update/direct-invite-evaluation.json',JSON.stringify({localOnly:true,signupDisabled:true,operatorInviteWorks:true,confirmationEmails:1,emailVerifiedByOneLink:true,automaticPlatformAdmission:false,automaticFamilyMembership:false,automaticProfileClaim:false,realEmailsSent:0,hostedChanges:false},null,2));console.log('PASS local operator invitation verifies email with one message while signup stays disabled; no automatic admission or profile claim');
+}finally{if(started)run(['rm','-f',name]);try{unlinkSync(file)}catch{}}

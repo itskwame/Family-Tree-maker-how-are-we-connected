@@ -32,3 +32,4 @@ output/hosted-beta/final/private/
 output/growth-local/private/
 dist-hosted-update/
 output/hosted-update/linux-package/
+output/hosted-update/functions/
