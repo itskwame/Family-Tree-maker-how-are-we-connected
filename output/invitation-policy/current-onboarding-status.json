@@ -1,0 +1,53 @@
+{
+  "at": "2026-11-29T00:26:26.452028+00:00",
+  "state": {
+    "eric": {
+      "claim_count": 0,
+      "verified_at": null,
+      "email_verified": false,
+      "last_sign_in_at": null,
+      "active_admission": false,
+      "membership_count": 0
+    },
+    "invitation": {
+      "expired": false,
+      "revoked": false,
+      "approved": false,
+      "consumed": false,
+      "expires_at": "2026-12-04T18:18:07.338257+00:00",
+      "recipient_matches": true,
+      "existing_target_matches": true
+    },
+    "account_count": 4,
+    "existing_person": {
+      "adult": true,
+      "unclaimed": true
+    }
+  },
+  "auth": {
+    "disable_signup": true,
+    "mailer_autoconfirm": false,
+    "site_url": "https://familyconnect-test--howareweconnected.netlify.app",
+    "uri_allow_list": "https://familyconnect-test--howareweconnected.netlify.app/phase6.html",
+    "rate_limit_email_sent": 30
+  },
+  "publishing": {
+    "production_locked": true,
+    "production_deploy": "695bc980d7f29b00080a8b97",
+    "builds_stopped": false,
+    "production_branch": "main",
+    "repository": "https://github.com/itskwame/Family-Tree-maker-how-are-we-connected",
+    "paid_site": false
+  },
+  "hostedWrites": false,
+  "emailsSent": 0,
+  "original_account_identities_preserved": true,
+  "family_tables_unchanged_since_send": {
+    "people": true,
+    "invitations": true,
+    "person_accounts": true,
+    "memberships": true,
+    "beta_admissions": true,
+    "networks": true
+  }
+}

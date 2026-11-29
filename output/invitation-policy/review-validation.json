@@ -1,0 +1,23 @@
+{
+  "reviewDateEastern": "2026-11-28",
+  "callbackUnitTestsPassed": 3,
+  "releaseBoundaryChecksPassed": 8,
+  "releaseBuildPassed": true,
+  "rebuiltAssetsMatchHostedCallback": true,
+  "localBrowserContinuationPassed": true,
+  "localEvidence": "single-email-continuation-test.json",
+  "pythonScriptsCompile": true,
+  "deploymentScriptSyntaxChecked": true,
+  "operationalWriteScriptsNotExecuted": true,
+  "secretPatternScanClean": true,
+  "generatedFunctionArchiveExcludedFromGit": true,
+  "initialLocalFailures": ["Auth timeout", "cold Vite page load timeout"],
+  "resolution": "Local-only retry after build completion with a 120-second cold-start timeout; callback test errors redact URLs.",
+  "hostedWrites": false,
+  "realEmailsSent": 0,
+  "pendingMigrationsApplied": false,
+  "newHostedPrivilegesGranted": false,
+  "approvalPoliciesChanged": false,
+  "productionPublishingLocked": true,
+  "policyStatus": "Two specifications only; executable migrations and private broker remain future implementation subject to hosted-release approval."
+}

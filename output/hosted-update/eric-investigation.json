@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-28T03:47:56.042099+00:00",
+  "at": "2026-11-29T00:07:43.325741+00:00",
   "state": {
     "status": 201,
     "body": [
@@ -42,184 +42,60 @@
     "body": {
       "result": [
         {
+          "event_message": "{\"auth_event\":{\"action\":\"logout\",\"actor_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"actor_username\":\"[email]\",\"actor_via_sso\":false,\"log_type\":\"account\"},\"component\":\"api\",\"duration\":20120332,\"level\":\"info\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/logout\",\"referer\":\"[URL redacted]",
+          "timestamp": "2026-11-28T04:24:11.000000"
+        },
+        {
+          "event_message": "{\"component\":\"api\",\"duration\":68332713,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/admin/users/bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"referer\":\"[URL redacted]",
+          "timestamp": "2026-11-28T04:23:57.000000"
+        },
+        {
+          "event_message": "{\"action\":\"login\",\"instance_id\":\"00000000-0000-0000-0000-000000000000\",\"level\":\"info\",\"login_method\":\"otp\",\"metering\":true,\"msg\":\"Login\",\"provider\":\"email\",\"time\":\"2026-11-28T04:23:57Z\",\"user_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\"}",
+          "timestamp": "2026-11-28T04:23:57.000000"
+        },
+        {
+          "event_message": "{\"auth_event\":{\"action\":\"user_recovery_requested\",\"actor_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"actor_username\":\"[email]\",\"actor_via_sso\":false,\"log_type\":\"user\"},\"component\":\"api\",\"duration\":28872210,\"level\":\"info\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/admin/generate_link\",\"referer\":\"[URL redacted]",
+          "timestamp": "2026-11-28T04:23:57.000000"
+        },
+        {
+          "event_message": "{\"auth_event\":{\"action\":\"login\",\"actor_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"actor_username\":\"[email]\",\"actor_via_sso\":false,\"log_type\":\"account\"},\"component\":\"api\",\"duration\":38058846,\"level\":\"info\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/verify\",\"referer\":\"[URL redacted]",
+          "timestamp": "2026-11-28T04:23:57.000000"
+        },
+        {
+          "event_message": "{\"auth_event\":{\"action\":\"logout\",\"actor_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"actor_username\":\"[email]\",\"actor_via_sso\":false,\"log_type\":\"account\"},\"component\":\"api\",\"duration\":6968259,\"level\":\"info\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/logout\",\"referer\":\"[URL redacted]",
+          "timestamp": "2026-11-28T04:22:56.000000"
+        },
+        {
+          "event_message": "{\"component\":\"api\",\"duration\":8262981,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/user\",\"referer\":\"[URL redacted]",
+          "timestamp": "2026-11-28T04:22:19.000000"
+        },
+        {
+          "event_message": "{\"action\":\"login\",\"instance_id\":\"00000000-0000-0000-0000-000000000000\",\"level\":\"info\",\"login_method\":\"otp\",\"metering\":true,\"msg\":\"Login\",\"provider\":\"email\",\"time\":\"2026-11-28T04:22:16Z\",\"user_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\"}",
+          "timestamp": "2026-11-28T04:22:16.000000"
+        },
+        {
+          "event_message": "{\"auth_event\":{\"action\":\"login\",\"actor_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"actor_username\":\"[email]\",\"actor_via_sso\":false,\"log_type\":\"account\"},\"component\":\"api\",\"duration\":73590783,\"level\":\"info\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/verify\",\"referer\":\"[URL redacted]",
+          "timestamp": "2026-11-28T04:22:16.000000"
+        },
+        {
+          "event_message": "{\"auth_event\":{\"action\":\"user_recovery_requested\",\"actor_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"actor_username\":\"[email]\",\"actor_via_sso\":false,\"log_type\":\"user\"},\"component\":\"api\",\"duration\":119299929,\"level\":\"info\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/admin/generate_link\",\"referer\":\"[URL redacted]",
+          "timestamp": "2026-11-28T04:22:16.000000"
+        },
+        {
+          "event_message": "{\"component\":\"api\",\"duration\":137730098,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/admin/users/bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"referer\":\"[URL redacted]",
+          "timestamp": "2026-11-28T04:22:15.000000"
+        },
+        {
+          "event_message": "{\"component\":\"api\",\"duration\":29615805,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/settings\",\"referer\":\"[URL redacted]",
+          "timestamp": "2026-11-28T03:51:36.000000"
+        },
+        {
           "event_message": "{\"action\":\"login\",\"instance_id\":\"00000000-0000-0000-0000-000000000000\",\"level\":\"info\",\"login_method\":\"token\",\"metering\":true,\"msg\":\"Login\",\"time\":\"2026-11-28T03:45:08Z\",\"user_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\"}",
           "timestamp": "2026-11-28T03:45:08.000000"
         },
         {
           "event_message": "{\"auth_event\":{\"action\":\"token_revoked\",\"actor_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"actor_username\":\"[email]\",\"actor_via_sso\":false,\"log_type\":\"token\"},\"component\":\"api\",\"duration\":357463073,\"grant_type\":\"refresh_token\",\"level\":\"info\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/token\",\"referer\":\"[URL redacted]",
           "timestamp": "2026-11-28T03:45:08.000000"
-        },
-        {
-          "event_message": "{\"action\":\"login\",\"instance_id\":\"00000000-0000-0000-0000-000000000000\",\"level\":\"info\",\"login_method\":\"token\",\"metering\":true,\"msg\":\"Login\",\"time\":\"2026-11-27T22:05:46Z\",\"user_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\"}",
-          "timestamp": "2026-11-27T22:05:46.000000"
-        },
-        {
-          "event_message": "{\"auth_event\":{\"action\":\"token_revoked\",\"actor_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"actor_username\":\"[email]\",\"actor_via_sso\":false,\"log_type\":\"token\"},\"component\":\"api\",\"duration\":369200807,\"grant_type\":\"refresh_token\",\"level\":\"info\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/token\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T22:05:46.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":9764178,\"error\":\"422: Signups not allowed for otp\",\"error_code\":\"otp_disabled\",\"level\":\"warning\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/otp\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T21:37:29.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":912022,\"error\":\"422: Signups not allowed for otp\",\"error_code\":\"otp_disabled\",\"level\":\"warning\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/otp\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T21:36:26.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":116220488,\"error\":\"422: Signups not allowed for otp\",\"error_code\":\"otp_disabled\",\"level\":\"warning\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/otp\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T21:36:12.000000"
-        },
-        {
-          "event_message": "{\"auth_event\":{\"action\":\"token_revoked\",\"actor_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"actor_username\":\"[email]\",\"actor_via_sso\":false,\"log_type\":\"token\"},\"component\":\"api\",\"duration\":343972961,\"grant_type\":\"refresh_token\",\"level\":\"info\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/token\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T21:07:04.000000"
-        },
-        {
-          "event_message": "{\"action\":\"login\",\"instance_id\":\"00000000-0000-0000-0000-000000000000\",\"level\":\"info\",\"login_method\":\"token\",\"metering\":true,\"msg\":\"Login\",\"time\":\"2026-11-27T21:07:04Z\",\"user_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\"}",
-          "timestamp": "2026-11-27T21:07:04.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":37473004,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/settings\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T20:23:19.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":103596883,\"error\":\"422: Signups not allowed for otp\",\"error_code\":\"otp_disabled\",\"level\":\"warning\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/otp\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T20:08:23.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":64911974,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/admin/users/bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T17:49:11.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":16567726,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/user\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T17:44:25.000000"
-        },
-        {
-          "event_message": "{\"auth_event\":{\"action\":\"user_signedup\",\"actor_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"actor_username\":\"[email]\",\"actor_via_sso\":false,\"log_type\":\"team\",\"traits\":{\"provider\":\"email\"}},\"component\":\"api\",\"duration\":118265111,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/verify\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T17:44:23.000000"
-        },
-        {
-          "event_message": "{\"action\":\"login\",\"instance_id\":\"00000000-0000-0000-0000-000000000000\",\"level\":\"info\",\"login_method\":\"implicit\",\"metering\":true,\"msg\":\"Login\",\"time\":\"2026-11-27T17:44:23Z\",\"user_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\"}",
-          "timestamp": "2026-11-27T17:44:23.000000"
-        },
-        {
-          "event_message": "{\"auth_event\":{\"action\":\"user_confirmation_requested\",\"actor_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"actor_username\":\"[email]\",\"actor_via_sso\":false,\"log_type\":\"user\"},\"component\":\"api\",\"duration\":571683591,\"level\":\"info\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/resend\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T17:43:18.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":166612688,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/admin/users/bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T17:43:17.000000"
-        },
-        {
-          "event_message": "{\"auth_event\":{\"action\":\"user_modified\",\"actor_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"actor_username\":\"[email]\",\"actor_via_sso\":false,\"log_type\":\"user\",\"traits\":{\"reason\":\"unconfirmed_password_cleared\"}},\"component\":\"api\",\"duration\":140688882,\"error\":\"422: Signups not allowed for this instance\",\"error_code\":\"signup_disabled\",\"level\":\"warning\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/otp\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T17:31:36.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":70843184,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/admin/users/bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T17:30:21.000000"
-        },
-        {
-          "event_message": "{\"component\":\"reloader\",\"grace_period_duration\":\"2s\",\"level\":\"info\",\"msg\":\"reloading api with new configuration\",\"notify_enabled\":true,\"poller_enabled\":false,\"poller_interval\":\"10s\",\"signal_enabled\":false,\"signal_number\":10,\"time\":\"2026-11-27T17:29:11Z\"}",
-          "timestamp": "2026-11-27T17:29:11.000000"
-        },
-        {
-          "event_message": "{\"component\":\"apiworker\",\"config_conn_max_idle_time\":\"1m0s\",\"config_conn_max_lifetime\":\"0s\",\"config_conn_percentage\":0,\"config_max_idle_pool_size\":10,\"config_max_pool_size\":10,\"level\":\"info\",\"limit_conn_max_idle_time\":\"1m0s\",\"limit_conn_max_lifetime\":\"0s\",\"limit_max_idle_conns\":10,\"limit_max_open_conns\":10,\"limit_strategy\":\"fixed\",\"msg\":\"applying connection limits to db using the \\\"fixed\\\" strategy\",\"server_max_conns\":60,\"time\":\"2026-11-27T17:29:11Z\",\"worker_type\":\"apiworker_db_worker\"}",
-          "timestamp": "2026-11-27T17:29:11.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"level\":\"warning\",\"msg\":\"DEPRECATION NOTICE: GOTRUE_JWT_DEFAULT_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon\",\"time\":\"2026-11-27T17:29:11Z\"}",
-          "timestamp": "2026-11-27T17:29:11.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"level\":\"warning\",\"msg\":\"DEPRECATION NOTICE: GOTRUE_JWT_ADMIN_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon\",\"time\":\"2026-11-27T17:29:11Z\"}",
-          "timestamp": "2026-11-27T17:29:11.000000"
-        },
-        {
-          "event_message": "{\"auth_event\":{\"action\":\"user_signedup\",\"actor_id\":\"00000000-0000-0000-0000-000000000000\",\"actor_username\":\"service_role\",\"actor_via_sso\":false,\"log_type\":\"team\",\"traits\":{\"provider\":\"email\",\"user_email\":\"[email]\",\"user_id\":\"bd93f4e9-347d-411e-81a9-85c33b8f1360\",\"user_phone\":\"\"}},\"component\":\"api\",\"duration\":239945760,\"level\":\"info\",\"method\":\"POST\",\"msg\":\"request completed\",\"path\":\"/admin/users\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T17:29:07.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":165763,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/settings\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T17:26:55.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":21903658,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/settings\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T17:21:26.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":29474688,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/settings\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T17:15:52.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":20219772,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/settings\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T15:48:24.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":34145853,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/settings\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T15:35:05.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":161464,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/settings\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T14:53:20.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":2178054,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/settings\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T14:52:46.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"duration\":53883150,\"level\":\"info\",\"method\":\"GET\",\"msg\":\"request completed\",\"path\":\"/settings\",\"referer\":\"[URL redacted]",
-          "timestamp": "2026-11-27T14:51:54.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"level\":\"warning\",\"msg\":\"DEPRECATION NOTICE: GOTRUE_JWT_DEFAULT_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon\",\"time\":\"2026-11-27T14:31:52Z\"}",
-          "timestamp": "2026-11-27T14:31:52.000000"
-        },
-        {
-          "event_message": "{\"component\":\"reloader\",\"grace_period_duration\":\"2s\",\"level\":\"info\",\"msg\":\"reloading api with new configuration\",\"notify_enabled\":true,\"poller_enabled\":false,\"poller_interval\":\"10s\",\"signal_enabled\":false,\"signal_number\":10,\"time\":\"2026-11-27T14:31:52Z\"}",
-          "timestamp": "2026-11-27T14:31:52.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"level\":\"warning\",\"msg\":\"DEPRECATION NOTICE: GOTRUE_JWT_ADMIN_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon\",\"time\":\"2026-11-27T14:31:52Z\"}",
-          "timestamp": "2026-11-27T14:31:52.000000"
-        },
-        {
-          "event_message": "{\"component\":\"apiworker\",\"config_conn_max_idle_time\":\"1m0s\",\"config_conn_max_lifetime\":\"0s\",\"config_conn_percentage\":0,\"config_max_idle_pool_size\":10,\"config_max_pool_size\":10,\"level\":\"info\",\"limit_conn_max_idle_time\":\"1m0s\",\"limit_conn_max_lifetime\":\"0s\",\"limit_max_idle_conns\":10,\"limit_max_open_conns\":10,\"limit_strategy\":\"fixed\",\"msg\":\"applying connection limits to db using the \\\"fixed\\\" strategy\",\"server_max_conns\":60,\"time\":\"2026-11-27T14:31:52Z\",\"worker_type\":\"apiworker_db_worker\"}",
-          "timestamp": "2026-11-27T14:31:52.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"level\":\"warning\",\"msg\":\"DEPRECATION NOTICE: GOTRUE_JWT_ADMIN_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon\",\"time\":\"2026-11-27T14:28:23Z\"}",
-          "timestamp": "2026-11-27T14:28:23.000000"
-        },
-        {
-          "event_message": "{\"component\":\"reloader\",\"grace_period_duration\":\"2s\",\"level\":\"info\",\"msg\":\"reloading api with new configuration\",\"notify_enabled\":true,\"poller_enabled\":false,\"poller_interval\":\"10s\",\"signal_enabled\":false,\"signal_number\":10,\"time\":\"2026-11-27T14:28:23Z\"}",
-          "timestamp": "2026-11-27T14:28:23.000000"
-        },
-        {
-          "event_message": "{\"component\":\"apiworker\",\"config_conn_max_idle_time\":\"1m0s\",\"config_conn_max_lifetime\":\"0s\",\"config_conn_percentage\":0,\"config_max_idle_pool_size\":10,\"config_max_pool_size\":10,\"level\":\"info\",\"limit_conn_max_idle_time\":\"1m0s\",\"limit_conn_max_lifetime\":\"0s\",\"limit_max_idle_conns\":10,\"limit_max_open_conns\":10,\"limit_strategy\":\"fixed\",\"msg\":\"applying connection limits to db using the \\\"fixed\\\" strategy\",\"server_max_conns\":60,\"time\":\"2026-11-27T14:28:23Z\",\"worker_type\":\"apiworker_db_worker\"}",
-          "timestamp": "2026-11-27T14:28:23.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"level\":\"warning\",\"msg\":\"DEPRECATION NOTICE: GOTRUE_JWT_DEFAULT_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon\",\"time\":\"2026-11-27T14:28:23Z\"}",
-          "timestamp": "2026-11-27T14:28:23.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"level\":\"warning\",\"msg\":\"DEPRECATION NOTICE: GOTRUE_JWT_DEFAULT_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon\",\"time\":\"2026-11-27T14:24:48Z\"}",
-          "timestamp": "2026-11-27T14:24:48.000000"
-        },
-        {
-          "event_message": "{\"component\":\"reloader\",\"grace_period_duration\":\"2s\",\"level\":\"info\",\"msg\":\"reloading api with new configuration\",\"notify_enabled\":true,\"poller_enabled\":false,\"poller_interval\":\"10s\",\"signal_enabled\":false,\"signal_number\":10,\"time\":\"2026-11-27T14:24:48Z\"}",
-          "timestamp": "2026-11-27T14:24:48.000000"
-        },
-        {
-          "event_message": "{\"component\":\"reloader\",\"grace_period_duration\":\"2s\",\"level\":\"info\",\"msg\":\"env GOTRUE_RATE_LIMIT_EMAIL_SENT changed, updating Email limiter from 2/1h to 30\",\"notify_enabled\":true,\"poller_enabled\":false,\"poller_interval\":\"10s\",\"rate_limit_env\":\"GOTRUE_RATE_LIMIT_EMAIL_SENT\",\"rate_limit_field\":\"Email\",\"rate_limit_new\":\"30\",\"rate_limit_old\":\"2/1h\",\"signal_enabled\":false,\"signal_number\":10,\"time\":\"2026-11-27T14:24:48Z\"}",
-          "timestamp": "2026-11-27T14:24:48.000000"
-        },
-        {
-          "event_message": "{\"component\":\"api\",\"level\":\"warning\",\"msg\":\"DEPRECATION NOTICE: GOTRUE_JWT_ADMIN_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon\",\"time\":\"2026-11-27T14:24:48Z\"}",
-          "timestamp": "2026-11-27T14:24:48.000000"
-        },
-        {
-          "event_message": "{\"component\":\"apiworker\",\"config_conn_max_idle_time\":\"1m0s\",\"config_conn_max_lifetime\":\"0s\",\"config_conn_percentage\":0,\"config_max_idle_pool_size\":10,\"config_max_pool_size\":10,\"level\":\"info\",\"limit_conn_max_idle_time\":\"1m0s\",\"limit_conn_max_lifetime\":\"0s\",\"limit_max_idle_conns\":10,\"limit_max_open_conns\":10,\"limit_strategy\":\"fixed\",\"msg\":\"applying connection limits to db using the \\\"fixed\\\" strategy\",\"server_max_conns\":60,\"time\":\"2026-11-27T14:24:48Z\",\"worker_type\":\"apiworker_db_worker\"}",
-          "timestamp": "2026-11-27T14:24:48.000000"
         }
       ]
     }

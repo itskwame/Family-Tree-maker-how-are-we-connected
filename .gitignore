@@ -31,5 +31,8 @@ local/beta-restore/
 output/hosted-beta/final/private/
 output/growth-local/private/
 dist-hosted-update/
+dist-invitation-callback/
+output/invitation-policy/functions/
+output/invitation-policy/deployment-temp/
 output/hosted-update/linux-package/
 output/hosted-update/functions/

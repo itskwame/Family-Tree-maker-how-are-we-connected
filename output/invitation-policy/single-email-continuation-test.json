@@ -1,0 +1,18 @@
+{
+  "localOnly": true,
+  "oneEmail": true,
+  "signupDisabled": true,
+  "exactCallbackAllowlist": true,
+  "originalInvitationFragmentPreserved": true,
+  "browserSavesContext": true,
+  "pendingReloadPreservesContext": true,
+  "emailVerified": true,
+  "automaticAdmission": false,
+  "automaticClaim": false,
+  "currentPolicyGatesEnforced": true,
+  "explicitAcceptanceClaimsExistingPerson": true,
+  "noDuplicatePerson": true,
+  "contributorOnly": true,
+  "replayDenied": true,
+  "hostedChanges": false
+}

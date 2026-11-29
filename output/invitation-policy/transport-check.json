@@ -1,0 +1,9 @@
+{
+  "missingApiKeyReadOnlyStatus": 401,
+  "gatewayError": "No API key found in request",
+  "correctedReadOnlyStatus": 200,
+  "accountCreated": false,
+  "existingAccountsPreserved": true,
+  "familyDataPreserved": true,
+  "emailRequestRetried": false
+}

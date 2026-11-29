@@ -1,0 +1,1 @@
+Initial local callback test failed: Auth appended a second fragment; original application could not parse the combined callback. Synthetic credentials omitted.

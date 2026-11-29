@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-29T00:11:00.606170+00:00",
+  "accountCreated": true,
+  "acceptedEmailRequests": 1,
+  "gatewayRejectedRequests": 1,
+  "authInviteAccepted": true,
+  "inboxDeliveryConfirmed": false,
+  "existingAccountsPreserved": true,
+  "existingFamilyDataPreserved": true,
+  "originalInvitationPreserved": true,
+  "access": {
+    "membership": 0,
+    "profile_claim": 0,
+    "platform_admission": 0
+  },
+  "publicSignupDisabled": true,
+  "approvalPoliciesChanged": false,
+  "separatelyApprovedCorrectedRequest": true,
+  "automaticRetry": false
+}
