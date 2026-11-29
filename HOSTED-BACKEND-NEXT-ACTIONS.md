@@ -1,3 +1,5 @@
+**November 29 local invitation-policy candidate:** both proposed migrations, private delivery broker and onboarding UI are implemented and rehearsed locally. See [test results, exact transaction hashes and pending approval scope](output/invitation-policy/local/final-review.html). No hosted migrations, deployment, permission/admission changes or real emails were performed. Eric remains unverified; his original family invitation is valid, but the verification-email window has elapsed. One replacement verification email requires separate approval.
+
 Current result: [draft deployed; email confirmation follow-up pending](HOSTED-PERSONAL-DEPLOYMENT-RESULT.md).
 
 Current personal-testing approval: [reviewed draft, Auth, founder account and email request](HOSTED-PERSONAL-DEPLOYMENT-REQUEST.md). This supersedes older redirect-retention, account-selection and Netlify-access notes below.

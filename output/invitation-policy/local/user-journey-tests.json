@@ -1,0 +1,30 @@
+{
+  "at": "2026-11-29T01:37:05.686Z",
+  "passed": true,
+  "checks": [
+    "Public signup remains disabled",
+    "Inviter administrator can approve a known adult",
+    "Cross-family approval denied",
+    "Recipient email self-approval denied",
+    "Client cannot appoint administrators",
+    "Minor invitation denied",
+    "Disputed identity fails closed",
+    "Guardian-sensitive adult excluded from ordinary approval",
+    "Material identity change invalidates approval",
+    "Revoked invitation cannot queue email",
+    "Expired invitation cannot queue email",
+    "Broker denies untrusted origin, unauthenticated and foreign-family senders",
+    "One durable attempt; caller email/redirect ignored; replay sends no extra email",
+    "Broker creates Auth account only; no admission before verification",
+    "New user verifies once, resumes after reload, sees intended profile and explicitly claims existing record without operator provisioning",
+    "Replay, contributor approval and delegated founder escalation denied",
+    "Existing verified account reused without mail; explicit claiming still required",
+    "Invitation cannot reactivate a suspended account",
+    "50-relative group intake is bounded, account-free and sends no mail",
+    "Group creator may review known adult; group revocation invalidates derived invitation",
+    "Private evidence, tokens, outbox and intake tables deny direct browser reads"
+  ],
+  "realEmailsSent": 0,
+  "localMailpitEmails": 1,
+  "hostedWrites": false
+}

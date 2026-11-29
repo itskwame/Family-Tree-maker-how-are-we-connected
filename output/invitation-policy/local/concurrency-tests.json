@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-29T22:03:01.844Z",
+  "passed": true,
+  "checks": [
+    "Competing recipients cannot claim the same profile",
+    "Concurrent invitations cannot claim two profiles for one user in a family",
+    "Atomic recipient cooldown prevents parallel duplicate email intents",
+    "Concurrent broker workers authorize exactly one email attempt",
+    "Uncertain attempt cannot be reclaimed or retried",
+    "Group creator approves known adult; verified account completes without operator admission",
+    "Group creator cannot review their own membership request",
+    "Pre-auth intake recipient cannot approve their own request"
+  ],
+  "hostedWrites": false,
+  "emailsSent": 0,
+  "syntheticLocalOnly": true
+}

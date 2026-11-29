@@ -1,0 +1,42 @@
+{
+  "at": "2026-11-29T23:21:58.855Z",
+  "sourceHashesVerified": true,
+  "transactionSha256": "a05ffb9ea6602d49db41c57a524418e10e33edd90b0b906b4cf83bae2ccdeef1",
+  "suites": [
+    {
+      "name": "Hosted-copy security and rollback",
+      "file": "offline-security-tests.json",
+      "passed": true,
+      "checks": 27
+    },
+    {
+      "name": "Local API and browser journey",
+      "file": "user-journey-tests.json",
+      "passed": true,
+      "checks": 21
+    },
+    {
+      "name": "Concurrent claims and delivery",
+      "file": "concurrency-tests.json",
+      "passed": true,
+      "checks": 8
+    },
+    {
+      "name": "Administrator and mobile UI",
+      "file": "ui-tests.json",
+      "passed": true,
+      "checks": 4
+    }
+  ],
+  "brokerAndCallbackUnitTests": 7,
+  "releaseBoundaryChecks": 8,
+  "nondeployableCleanBuildPassed": true,
+  "mobileProfileScreenshotInspected": true,
+  "realEmailsSent": 0,
+  "hostedWrites": false,
+  "localPostgresCrashRecovered": true,
+  "recoveredCopyFingerprintsVerified": true,
+  "exactTransactionRehearsalPassed": true,
+  "productionLocked": true,
+  "publicSignupDisabled": true
+}

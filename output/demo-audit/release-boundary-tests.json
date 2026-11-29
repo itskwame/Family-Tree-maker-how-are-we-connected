@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29T00:26:54.504Z",
+  "date": "2026-11-29T20:59:11.330Z",
   "checks": [
     {
       "name": "Unconfigured release cannot reuse development or legacy .env credentials",

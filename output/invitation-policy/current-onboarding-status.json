@@ -1,13 +1,15 @@
 {
-  "at": "2026-11-29T00:26:26.452028+00:00",
+  "at": "2026-11-29T23:21:10.882129+00:00",
   "state": {
     "eric": {
+      "invited_at": "2026-11-29T00:10:58.856003+00:00",
       "claim_count": 0,
       "verified_at": null,
       "email_verified": false,
       "last_sign_in_at": null,
       "active_admission": false,
-      "membership_count": 0
+      "membership_count": 0,
+      "verification_sent_at": "2026-11-29T00:10:58.856003+00:00"
     },
     "invitation": {
       "expired": false,
@@ -29,7 +31,8 @@
     "mailer_autoconfirm": false,
     "site_url": "https://familyconnect-test--howareweconnected.netlify.app",
     "uri_allow_list": "https://familyconnect-test--howareweconnected.netlify.app/phase6.html",
-    "rate_limit_email_sent": 30
+    "rate_limit_email_sent": 30,
+    "mailer_otp_exp": 3600
   },
   "publishing": {
     "production_locked": true,

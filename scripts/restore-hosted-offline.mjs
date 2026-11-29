@@ -6,7 +6,7 @@ import {join,resolve} from 'node:path';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 const vault=join(process.env.LOCALAPPDATA,'FamilyConnect','Recovery','jmsntxwkaneluqgnzzim');
-const {runDir,stage}=JSON.parse(readFileSync(join(vault,process.argv.includes('--growth-update')?'growth-update-latest.json':'latest-capture.json')));
+const {runDir,stage}=JSON.parse(readFileSync(join(vault,process.argv.includes('--invitation-policy')?'invitation-policy-latest.json':process.argv.includes('--growth-update')?'growth-update-latest.json':'latest-capture.json')));
 assert.equal(stage,'backup');assert(resolve(runDir).startsWith(resolve(vault)+ '\\'));
 const manifest=JSON.parse(readFileSync(join(runDir,'manifest.json')));
 for(const file of manifest.files)assert.equal(createHash('sha256').update(readFileSync(join(runDir,file.file))).digest('hex'),file.sha256);

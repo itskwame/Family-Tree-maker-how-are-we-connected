@@ -1,0 +1,30 @@
+{
+  "at": "2026-11-29T22:02:30.657Z",
+  "currentHostedCopy": true,
+  "tablesPreserved": 96,
+  "authAccounts": 4,
+  "authIdentities": 4,
+  "fullCatalogMatched": true,
+  "normalizationNotes": [
+    "Reparsed birthday CHECK on destination PostgreSQL",
+    "GraphQL schema-cache sequence advances on DDL, including rolled-back DDL; application sequences preserved"
+  ],
+  "forcedFailureRolledBack": true,
+  "committedApplyPreservedRows": true,
+  "exactPreactivationRollbackPassed": true,
+  "reapplyPassed": true,
+  "allApplicationTablesRLS": true,
+  "network": "none",
+  "ports": 0,
+  "hostedWrites": false,
+  "migrations": [
+    {
+      "file": "20261128000100_invitation_risk_policy.sql",
+      "sha256": "214ee727e2b3b689e1f338159e3332d87da0ed75859c82c951a1832878d97e80"
+    },
+    {
+      "file": "20261128000200_invitation_delivery.sql",
+      "sha256": "5bc09e97f534425e040f78cb68dd48df73164d6eeb0ca5adb43fe436bfdb7f68"
+    }
+  ]
+}

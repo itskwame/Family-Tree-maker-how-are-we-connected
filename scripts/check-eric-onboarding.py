@@ -28,7 +28,7 @@ def api(path, query=None):
 
 query = """select jsonb_build_object(
  'account_count',(select count(*) from auth.users),
- 'eric',(select jsonb_build_object('email_verified',email_confirmed_at is not null,'verified_at',email_confirmed_at,'last_sign_in_at',last_sign_in_at,
+ 'eric',(select jsonb_build_object('email_verified',email_confirmed_at is not null,'verified_at',email_confirmed_at,'last_sign_in_at',last_sign_in_at,'verification_sent_at',confirmation_sent_at,'invited_at',invited_at,
    'membership_count',(select count(*) from familyconnect.memberships where user_id=u.id),
    'claim_count',(select count(*) from familyconnect.person_accounts where user_id=u.id),
    'active_admission',exists(select 1 from familyconnect.beta_admissions where user_id=u.id and active and u.email_confirmed_at is not null)) from auth.users u where lower(email)='ewhite1335@gmail.com'),
@@ -48,7 +48,7 @@ site = get('https://api.netlify.com/api/v1/sites/' + SITE, key)
 build = site.get('build_settings') or {}
 report = {
     'at': datetime.now(timezone.utc).isoformat(), 'state': state,
-    'auth': {k: auth.get(k) for k in ['disable_signup', 'mailer_autoconfirm', 'site_url', 'uri_allow_list', 'rate_limit_email_sent']},
+    'auth': {k: auth.get(k) for k in ['disable_signup', 'mailer_autoconfirm', 'site_url', 'uri_allow_list', 'rate_limit_email_sent', 'mailer_otp_exp']},
     'publishing': {'production_locked': site['published_deploy'].get('locked'), 'production_deploy': site['published_deploy']['id'],
                    'builds_stopped': build.get('stop_builds'), 'production_branch': build.get('repo_branch'),
                    'repository': build.get('repo_url'), 'paid_site': site.get('premium')},

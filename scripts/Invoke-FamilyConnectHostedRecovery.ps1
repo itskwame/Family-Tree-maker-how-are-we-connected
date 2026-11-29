@@ -1,5 +1,5 @@
 [CmdletBinding()]
-param([ValidateSet('preflight','backup','verify')][string]$Stage='preflight', [ValidateSet('original','growth-update')][string]$Purpose='original')
+param([ValidateSet('preflight','backup','verify')][string]$Stage='preflight', [ValidateSet('original','growth-update','invitation-policy')][string]$Purpose='original')
 $ErrorActionPreference='Stop'
 $vault=Join-Path $env:LOCALAPPDATA 'FamilyConnect\Recovery\jmsntxwkaneluqgnzzim'
 $acl=Get-Acl -LiteralPath $vault

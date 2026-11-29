@@ -1,0 +1,13 @@
+{
+  "at": "2026-11-29T22:03:34.153Z",
+  "passed": true,
+  "checks": [
+    "Family administrator approves and sends through the actual UI",
+    "Mobile newcomer follows email link, verifies, sees profile and joins without an operator",
+    "Account-free group request, creator review and single-email joining all work through the UI",
+    "Expired unverified account is reused for one replacement verification email and existing-profile claim"
+  ],
+  "localMailpitEmails": 3,
+  "realEmailsSent": 0,
+  "hostedWrites": false
+}

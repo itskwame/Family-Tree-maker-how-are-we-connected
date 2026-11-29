@@ -1,0 +1,91 @@
+{
+  "at": "2026-11-29T23:20:02.414Z",
+  "project": "jmsntxwkaneluqgnzzim",
+  "hostedApprovalGranted": false,
+  "hostedWrites": false,
+  "migrations": [
+    {
+      "file": "local/phase6/supabase/migrations/20261128000100_invitation_risk_policy.sql",
+      "version": "20261128000100_invitation_risk_policy.sql",
+      "sha256": "214ee727e2b3b689e1f338159e3332d87da0ed75859c82c951a1832878d97e80"
+    },
+    {
+      "file": "local/phase6/supabase/migrations/20261128000200_invitation_delivery.sql",
+      "version": "20261128000200_invitation_delivery.sql",
+      "sha256": "5bc09e97f534425e040f78cb68dd48df73164d6eeb0ca5adb43fe436bfdb7f68"
+    }
+  ],
+  "transactionSha256": "a05ffb9ea6602d49db41c57a524418e10e33edd90b0b906b4cf83bae2ccdeef1",
+  "originalTablesPreserved": 96,
+  "wrapperForcedRollbackPassed": true,
+  "wrapperCommittedApplyPassed": true,
+  "wrapperCommittedRollbackPassed": true,
+  "files": [
+    {
+      "file": "local/phase6/supabase/migrations/20261128000100_invitation_risk_policy.sql",
+      "sha256": "214ee727e2b3b689e1f338159e3332d87da0ed75859c82c951a1832878d97e80"
+    },
+    {
+      "file": "local/phase6/supabase/migrations/20261128000200_invitation_delivery.sql",
+      "sha256": "5bc09e97f534425e040f78cb68dd48df73164d6eeb0ca5adb43fe436bfdb7f68"
+    },
+    {
+      "file": "server/invitation-handler.mjs",
+      "sha256": "68544d9382525e0649da400a9a6af4364d72b0c830a4a81914e86ba0870df660"
+    },
+    {
+      "file": "deployment/netlify/functions/invitations.mjs",
+      "sha256": "d46fcfeb4e62cef2faf831ffa66e9a06ad006b14dbbaad36f04a68d86669d5ee"
+    },
+    {
+      "file": "src/phase6/invitation-delivery.js",
+      "sha256": "f05c8a6c62e4ab72973c0de9735a8b84de71892428676c016f125b93a0bfbe2c"
+    },
+    {
+      "file": "src/phase6/InvitationRequests.jsx",
+      "sha256": "7de804077ff8c478028caf2b2a1ef811e4dabc41493f55197e5ff97799bb3cc0"
+    },
+    {
+      "file": "src/phase6/Growth.jsx",
+      "sha256": "631f16739a48013a371499b9ae202cbf2d50dcdf98597aad75d69483005ddd1e"
+    },
+    {
+      "file": "src/phase6/main.jsx",
+      "sha256": "19a240cee81f8fdd5808f5d3884a6fa54f98d2dc9a6bd19303b160739bcdf6a3"
+    },
+    {
+      "file": "src/phase6/BetaOnboarding.jsx",
+      "sha256": "eb6d2a5bc183f976951713deab12a4cde2b6ddfb304e286cb1e566aaabdc2e1c"
+    },
+    {
+      "file": "output/invitation-policy/local/reviewed-transaction.sql",
+      "sha256": "a05ffb9ea6602d49db41c57a524418e10e33edd90b0b906b4cf83bae2ccdeef1"
+    },
+    {
+      "file": "output/invitation-policy/local/rollback-reviewed-transaction.sql",
+      "sha256": "c640c56d14e0054068fdfea1dd11ee54cdc90cc292141727e280932f77ef1117"
+    },
+    {
+      "file": "output/invitation-policy/local/disable-preserving-data.sql",
+      "sha256": "9ac393e0f912bcff473a9e24e9654c2e7bf474c0ea04fca3990867634e000a06"
+    }
+  ],
+  "requiredScope": [
+    "Apply this exact transaction with a refreshed read-only drift check and short maintenance window",
+    "Deploy reviewed application and inactive broker to the locked familyconnect-test draft only; preserve upload function and its scoped configuration",
+    "Approve Eric original invitation explicitly as known adult using the current family administrator",
+    "Allow invite-bound non-founder admission after verification and explicit claim of Eric existing person record",
+    "Separately authorize one replacement verification email to Eric existing unverified Auth account; no automatic retries"
+  ],
+  "excluded": [
+    "Production publishing",
+    "Public signup",
+    "Paid services",
+    "Administrator/reviewer appointments",
+    "Founder grants",
+    "Account recreation",
+    "Other recipient emails",
+    "Weekly digests"
+  ],
+  "rollback": "Exact before activation; after use disable broker and restore prior functions while retaining all new workflow/account/claim records. No automatic access revocation."
+}
