@@ -12,7 +12,7 @@ try{
   await page.route('https://example.invalid/**',async r=>{const url=r.request().url();let data={};if(url.includes('fc_invitation_preview'))data={valid:true,inviter:'Your relative',network:'Your family'};if(url.includes('fc_group_preview'))data={valid:true,family:'Your family',inviter:'Your relative'};await r.fulfill({contentType:'application/json',body:JSON.stringify(data)})});
   await page.goto('http://127.0.0.1:5296/phase6.html'+(kind==='home'?'':kind==='personal'?'#invite='+'a'.repeat(64):'#family='+'b'.repeat(64)),{waitUntil:'networkidle'});
   await page.getByRole('heading',{level:1}).waitFor();
-  await page.getByText(kind==='home'?/FamilyConnect brings your family tree/:/private family tree/).first().waitFor();
+  await page.getByText(kind==='home'?/Explore your family tree/:/private family tree/).first().waitFor();
   assert.equal(await page.getByLabel('Email address',{exact:true}).count(),0,'No unexplained authentication form');
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'No horizontal page overflow');
   assert.equal(errors.length,0,errors.join('\n'));

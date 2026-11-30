@@ -1,18 +1,19 @@
 # Session handoff
 
-Updated 2026-11-30. Baseline `d1806d5`; working branch `fix/invitation-continuation-review`. The knowledge-system work is documentation-only. The owner's subsequent finalization request also authorizes a documentation-only commit/push to this existing development branch, conditional on no deployment. No merge is authorized.
+Updated 2026-11-30. Working branch: `fix/invitation-continuation-review`; committed knowledge delivery: `d1a7486`. Current task authorizes local presentation improvements using existing functionality under the feature freeze. Production publishing remains locked; prior documentation commit/push approval does not extend to this UX work.
 
-## Completed in this session
+## Latest completed work
 
-- Audited Git milestones, active entry/build/configuration code, phase reports, migration/deployment evidence, test routing and known failure records.
-- Added shared `AGENTS.md`, a small Claude entry pointer and task-specific knowledge. Preserved historical evidence and added supersession pointers to misleading entry documents.
-- Initial implementation made no application/schema/global-setting changes, production access, installations, email, commit, push or deployment. Finalization added read-only repository/hosting-trigger checks solely to verify the authorized push boundary; no application/database access or hosting-setting mutation.
-- Finalization adds [continuity observations](continuity.md) and the [project-independent starter](../templates/project-knowledge/README.md). The new request authorizes Git delivery of the approved documentation only. Git history and the verified remote branch establish delivery; an old instruction to commit/push is not authority for later sessions.
-- Documentation validation and cold-start review: see [validation](validation.md) for actual results and limitations. No application regression suite is claimed for this documentation task.
+- Reused the first-impression implementation rather than recreating it. Verified the frozen release JavaScript against its saved manifest: the recorded hosted artifact contains the abstract illustration; the earlier local review already has the labeled example. No new screenshot attachment was available to conclusively identify the owner's exact viewed images. No live hosting access was needed.
+- Refined landing headline/benefits and explicit fictional relationship explanation. Promoted Family Home welcome, tree exploration, relationship discovery and invitation/friend sharing. Collapsed weekly highlights and guardian reviews; moved home administrator queues after the family experience. Improved mobile navigation and empty-feed copy.
+- Existing identity checks, approval handlers, privacy boundaries, signup restrictions and token-free recommendation behavior retained. No schema, data, service, dependency or hosting-setting changes.
+- Local review: `output/customer-experience/review.html`. Test runner: `scripts/review-customer-experience.mjs`; result: `output/customer-experience/validation.json`. Screenshots use only synthetic fixtures with backend interception. Desktop 1440/1280 and mobile 390/320 at scale 1; mobile is emulated, not a physical device.
+- Validation covers overflow, runtime errors, sign-in gate, existing tree/relationship routes, collapsed reviews, guardian self-review absence and canonical friend recommendation. It does not establish human 5-15-second understanding or hosted behavior. Source JSX syntax also checked.
+- Original first-impression screenshot evidence preserved. Its test copy matcher now follows the revised landing benefits. Knowledge-system validation remains in [validation](validation.md); Trail remains deferred.
 
 ## Next actions, not standing permissions
 
-1. Owner reviews the local screenshot package. The additional UX remains undeployed; this knowledge task is not approval to release it.
+1. Owner reviews `output/customer-experience/review.html` and its desktop/mobile screenshots. The latest UX remains local and undeployed; this request authorizes no commit, push or release.
 2. After explicit release approval, an operator packages and validates the exact test-draft update with the existing restrictions. Consult [deployment](deployment.md), not old next-step prose.
 3. Owner/admin handles invitation approval; coordinate verification-email timing and reconcile the existing account/invitation/delivery state under authorization. The knowledge files intentionally contain no participant identity or private link.
 4. Observe the tester's actual understanding, explicit onboarding and first meaningful discovery, then a small authorized cohort. Use the existing local worksheet; report automation and human evidence separately.

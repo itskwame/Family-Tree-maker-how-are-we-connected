@@ -10,6 +10,7 @@
 | Engagement/growth model | `npm run test:growth:models` | Local model checks; inspect output-writing behavior |
 | Release separation | `npm run test:release-boundary` | Local configuration assertions; writes dated JSON evidence |
 | Landing/sharing/recovery UI | `node scripts/review-first-impression.mjs` | Vite + installed Chrome/Playwright, port 5296; backend intercepted; writes screenshots and reports |
+| Customer experience / Family Home layout | `node scripts/review-customer-experience.mjs` | Local Vite port 5297, installed Chrome/Playwright; synthetic intercepted backend, external traffic blocked, no env-file loading; desktop/mobile screenshots under `output/customer-experience` |
 | Local invitation policy/integration | `node scripts/test-invitation-policy-local.mjs`; concurrency/UI companions | Requires disposable beta-final Docker/Supabase stack; mutates synthetic records; UI suite starts temporary Auth container and sends local Mailpit messages |
 | Phase 6/6B/7, business or media | Corresponding named scripts in [package.json](../../package.json) | Local database/media/browser dependencies vary; read guards and cleanup before running |
 | Historic tree browser/print scenarios | `npm run test:family:browser` / `test:family:premium` | Prototype config, browser and fixtures; not a substitute for current-app onboarding tests |

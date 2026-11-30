@@ -1,6 +1,6 @@
 # Current project status
 
-Reviewed: 2026-11-30. Source baseline: `d1806d5` on `fix/invitation-continuation-review`. The 2026-11-30 documentation task made no runtime changes and performed no hosted checks.
+Reviewed: 2026-11-30. Knowledge-system delivery: `d1a7486` on `fix/invitation-continuation-review`. Subsequent local UX refinements are uncommitted review work; they are not a hosted release. No hosted checks were performed for this UX task.
 
 | Area | State and authority |
 | --- | --- |
@@ -9,6 +9,7 @@ Reviewed: 2026-11-30. Source baseline: `d1806d5` on `fix/invitation-continuation
 | Hosted database | **Recorded:** initial 20-migration execution, subsequent four-migration update, then exact two invitation migrations completed. Latest saved ledger count is 26; preservation checks passed. This is historical evidence, not a live inventory. |
 | Test draft | **Recorded:** reviewed invitation implementation deployed to the existing test draft; origin/method checks and asset comparison passed, existing upload archive preserved. No production publication. |
 | Additional first-impression work | **Verified local / recorded tests:** homepage explanation and example, invitation copy, mobile readability, group discovery routing and canonical friend recommendation are in the working source. Screenshots and local synthetic tests exist. **Deployment remains pending screenshot review/approval. Local HEAD is not the deployed asset set.** |
+| Customer experience refinement | **Verified local source, 2026-11-30:** simpler landing benefits and explicit fictional relationship result; Family Home welcome/discovery first, compact highlights/reviews, responsive navigation and welcoming empty feed. Existing functionality reused under feature freeze. Review: `output/customer-experience/review.html`; synthetic browser evidence: `output/customer-experience/validation.json`. No commit, push or deployment authorized by this UX request. |
 | Restricted capabilities | **Recorded restrictions:** production locked, public signup disabled, digest delivery disabled, paid services inactive. Do not present this as a fresh provider check. |
 | First invited tester | **Recorded as of 2026-11-29 Eastern:** original invitation pending administrator approval; explicit verification/claim flow not completed. A replacement email was authorized only with timing coordination after the improved experience is ready. Do not send based on this historical note. Current participant state is unknown without a separately scoped check. |
 | Human demand | **Unresolved:** no established human understanding-time, successful first-tester journey, voluntary-sharing or day-1/7/30 retention results. Automation demonstrates functionality only. |

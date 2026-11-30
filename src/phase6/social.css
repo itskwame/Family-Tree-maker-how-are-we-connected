@@ -3,3 +3,21 @@
 .social-network-heading>div{display:none}.social-network-heading{margin:0;justify-content:flex-end}.social-network-heading:has(.single-network){display:none}
 .social-title>button{flex-shrink:0;white-space:nowrap}.message-bubble{flex-shrink:0}.message-mobile-back{display:none}
 @media(max-width:800px){.message-mobile-back{display:block;text-align:left}.chat-focused .conversations{display:none}.social-root:has(.chat-focused) .social-title{display:none}.social-title>button{padding:10px}.message-history{max-height:420px}.conversation-panel{min-height:0}}
+.home-discovery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0 0 28px}
+.home-action{display:flex;flex-direction:column;align-items:flex-start;gap:12px;text-align:left;padding:24px;border-radius:20px;background:#eef0e7;border:1px solid #d4ddcd;color:#294738;line-height:1.5}
+.home-action.primary{background:#294738;color:#fff}
+.home-action strong{font-family:Georgia,serif;font-size:27px;font-weight:400;line-height:1.2}
+.home-action .step{font-size:11px;letter-spacing:.12em;color:inherit;margin:0}
+.home-action>span:last-child{font-size:16px}
+.social-root .social-title{margin:24px 0}
+.social-root .social-columns{grid-template-columns:minmax(0,1fr) 330px}
+.social-aside .home-building,.social-aside .engagement{padding:20px}
+.social-aside summary{cursor:pointer;font-weight:600;line-height:1.5}
+.social-aside .engagement-grid{grid-template-columns:1fr}
+.social-aside .home-privacy{background:transparent;border:0;padding:8px 20px;font-size:15px}
+.social-aside .home-privacy h2{font-size:22px}
+.social-aside .engagement h2{font-size:24px;margin-top:20px}
+@media(min-width:1100px){body:has(.social-root) main{max-width:1320px}.social-aside{position:static}}
+@media(max-width:800px){.home-discovery{grid-template-columns:1fr;gap:12px}.home-action{padding:20px;gap:8px}.home-action strong{font-size:25px}.social-root .social-columns{grid-template-columns:1fr}.social-root .social-title{align-items:flex-start}.social-root .social-title h1{font-size:34px}}
+
+@media(max-width:800px){body:has(.social-root) .tabs{flex-wrap:nowrap;overflow-x:auto}body:has(.social-root) .tabs button{flex:0 0 auto;white-space:nowrap}}

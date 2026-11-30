@@ -16,6 +16,7 @@ Spend no more than a minute adding one row below, when documentation writes are 
 | Date / task | Prior knowledge reused | Repeat investigation | Knowledge files read / actual tokens | Repair or unresolved need |
 | --- | --- | --- | --- | --- |
 | 2026-11-30 / documentation finalization | Agent guide, validation record and existing release-boundary pointers | Justified: new request to push required current branch/deploy-trigger checks; no onboarding or application investigation repeated | Not measured / unavailable | Added this method and a reusable generic template; keep actual development performance unmeasured |
+| 2026-11-30 / customer experience | Status, handoff and active-entry/test/security pointers; reused existing landing example and sharing | Justified: compared recorded deployed bundle against local review to avoid duplicating completed UX | 6 topic files / unavailable | Added current local screenshot and test pointers; exact owner-viewed screenshot version remains unconfirmed |
 
 Repeat field values: **none**, **justified** (state changed/uncertain), **avoidable** (same question and evidence already available), or **unknown**. A repeated topic alone is not an avoidable repeat.
 

@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "kind": "landing",
+      "width": 1440,
+      "scale": 1,
+      "noOverflow": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "family-empty",
+      "width": 1440,
+      "scale": 1,
+      "noOverflow": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "family-active",
+      "width": 1440,
+      "scale": 1,
+      "noOverflow": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "landing",
+      "width": 1280,
+      "scale": 1,
+      "noOverflow": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "family-empty",
+      "width": 1280,
+      "scale": 1,
+      "noOverflow": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "family-active",
+      "width": 1280,
+      "scale": 1,
+      "noOverflow": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "landing",
+      "width": 390,
+      "scale": 1,
+      "noOverflow": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "family-empty",
+      "width": 390,
+      "scale": 1,
+      "noOverflow": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "family-active",
+      "width": 390,
+      "scale": 1,
+      "noOverflow": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "landing",
+      "width": 320,
+      "scale": 1,
+      "noOverflow": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "family-empty",
+      "width": 320,
+      "scale": 1,
+      "noOverflow": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "family-active",
+      "width": 320,
+      "scale": 1,
+      "noOverflow": true,
+      "runtimeErrors": 0
+    }
+  ],
+  "backend": "intercepted synthetic fixtures",
+  "hostedRequests": 0,
+  "humanUsabilityEvidence": false
+}

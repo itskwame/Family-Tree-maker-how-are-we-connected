@@ -23,3 +23,7 @@ summary:focus-visible{outline:3px solid #294f3e;outline-offset:3px}
 .growth-options{grid-template-columns:repeat(2,minmax(0,1fr))}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline-color:#294f3e}
 @media(max-width:740px){.welcome h1{font-size:36px}.welcome.identity>section{display:block}.welcome.identity .promise,.welcome.identity .starting-family,.welcome.identity .inviter-initial,.welcome.identity .inviter-portrait{display:none}.welcome.identity h1{font-size:28px}.family-example{padding:22px 16px}.family-example h2{font-size:28px}.discovery button,.tabs button,.join-stages{font-size:14px}.growth-options{grid-template-columns:1fr}.brand{font-size:20px}.join-family .family-example{margin-top:24px}}
+.example-result{background:#fff;border:1px solid #d1dac7;border-radius:16px;padding:18px;display:grid;gap:8px;text-align:left}
+.example-result strong{font-family:Georgia,serif;font-size:23px;font-weight:400;line-height:1.35}
+.example-result .step{margin:0}
+.home-action:focus-visible,summary:focus-visible{outline:3px solid #9b5d24;outline-offset:4px}
