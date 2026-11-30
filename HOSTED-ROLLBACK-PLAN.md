@@ -1,3 +1,5 @@
+> Historical record: retained as evidence of its dated scope. Some status and next-step statements below are superseded. Read the [current knowledge summary](docs/knowledge/deployment.md) before acting. This file grants no new authorization.
+
 # Backup, rollback and disaster recovery
 
 Latest critical-blocker work: [20-migration security review](HOSTED-CRITICAL-BETA-REVIEW.md) and [operator recovery runbook](HOSTED-RECOVERY-RUNBOOK.md). Historical findings below are retained; use the linked review for current local test status. Hosted changes remain unapproved.

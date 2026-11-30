@@ -1,3 +1,5 @@
+> Historical record: retained as evidence of its dated scope. Some status and next-step statements below are superseded. Read the [current knowledge summary](../docs/knowledge/status.md) before acting. This file grants no new authorization.
+
 # Hosted image-processing candidate
 
 This directory is inactive: root `netlify.toml` is unchanged. Nothing here has been deployed. See [readiness review](../COST-READINESS-REVIEW.html).

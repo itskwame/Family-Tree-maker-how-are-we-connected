@@ -1,3 +1,5 @@
+> Historical record: retained as evidence of its dated scope. Some status and next-step statements below are superseded. Read the [current knowledge summary](docs/knowledge/status.md) before acting. This file grants no new authorization.
+
 # FamilyConnect Launch Readiness
 
 Last assessed: 2026-10-21 (America/New_York). Phase 6B historical evidence remains linked below.

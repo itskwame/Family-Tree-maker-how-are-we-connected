@@ -1,3 +1,5 @@
+> Historical record: retained as evidence of its dated scope. Some status and next-step statements below are superseded. Read the [current knowledge summary](../../docs/knowledge/status.md) before acting. This file grants no new authorization.
+
 # Hosted migration review candidates
 
 DRAFT ONLY. Do not execute against hosted Supabase. Read [migration plan](../../HOSTED-BETA-MIGRATION-PLAN.md) and resolve blockers. Copies retain local-only headers; no deployment runner is included. Quarantine requires consumer review. No seed or data-import file is included.

@@ -1,3 +1,5 @@
+> Historical record: retained as evidence of its dated scope. Some status and next-step statements below are superseded. Read the [current knowledge summary](docs/knowledge/status.md) before acting. This file grants no new authorization.
+
 Current update ? November 27, 2026: Supabase confirmed kwameowhite@gmail.com is email-verified. The approved one-use founder admission has now been activated. Click ?Check approval again? in the signed-in application to begin network creation. Earlier paused-admission notes below describe the prior state.
 
 # Controlled personal-testing deployment — November 27, 2026

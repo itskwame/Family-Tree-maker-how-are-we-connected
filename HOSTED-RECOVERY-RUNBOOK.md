@@ -1,3 +1,5 @@
+> Historical record: retained as evidence of its dated scope. Some status and next-step statements below are superseded. Read the [current knowledge summary](docs/knowledge/status.md) before acting. This file grants no new authorization.
+
 # Private-beta recovery procedure — approval required
 
 Source project: `jmsntxwkaneluqgnzzim`. No hosted export, restore, password reset, role change or destination creation was performed in this task. No hosted backup is available to this workspace. The prior read-only inventory listed no backups/PITR. Stop at the credential/destination gate below; a management API token is not permission to provision database login roles.

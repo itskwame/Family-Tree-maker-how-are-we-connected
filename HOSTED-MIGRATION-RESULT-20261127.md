@@ -1,3 +1,5 @@
+> Historical record: retained as evidence of its dated scope. Some status and next-step statements below are superseded. Read the [current knowledge summary](docs/knowledge/status.md) before acting. This file grants no new authorization.
+
 # Hosted migration completed — November 27, 2026
 
 **The approved 20-migration transaction completed successfully on Supabase project `jmsntxwkaneluqgnzzim` at 11:55 a.m. Eastern (16:55 UTC). Post-commit database, configuration and anonymous API checks passed, finishing at approximately noon Eastern.**
