@@ -2,6 +2,10 @@
 
 **Historical evidence and approval boundaries, reviewed 2026-11-30.** The 2026-11-30 knowledge-system task authorized no deployment, schema change, production access or real email. Do not execute a linked runner during orientation.
 
+## Latest scoped approval
+
+**Approved, 2026-11-30:** commit/push the reviewed customer-experience changes and deploy them to the existing test draft. Reuse the frozen invitation/upload functions; no migrations, paid services, new features or production unlock. Do not send replacement email until the owner confirms recipient availability. This approval applies only to this release, not future changes.
+
 ## Artifact and environment boundary
 
 - Default/release builds use [release-config.mjs](../../scripts/release-config.mjs); explicit target and reviewed public configuration are required. No legacy `.env` fallback or service key is allowed in the frontend.

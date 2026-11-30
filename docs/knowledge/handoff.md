@@ -1,6 +1,6 @@
 # Session handoff
 
-Updated 2026-11-30. Working branch: `fix/invitation-continuation-review`; committed knowledge delivery: `d1a7486`. Current task authorizes local presentation improvements using existing functionality under the feature freeze. Production publishing remains locked; prior documentation commit/push approval does not extend to this UX work.
+Updated 2026-11-30. Working branch: `fix/invitation-continuation-review`; committed knowledge delivery: `d1a7486`. The owner subsequently approved committing/pushing this reviewed UX and deploying it to the existing test draft only. This is a one-time scoped release approval. Production remains locked; replacement email is explicitly on hold until availability is confirmed.
 
 ## Latest completed work
 
@@ -13,7 +13,7 @@ Updated 2026-11-30. Working branch: `fix/invitation-continuation-review`; commit
 
 ## Next actions, not standing permissions
 
-1. Owner reviews `output/customer-experience/review.html` and its desktop/mobile screenshots. The latest UX remains local and undeployed; this request authorizes no commit, push or release.
+1. Owner approved the current screenshot package for the existing test draft. Complete scoped deployment and hosted verification; record the result here before real-user testing.
 2. After explicit release approval, an operator packages and validates the exact test-draft update with the existing restrictions. Consult [deployment](deployment.md), not old next-step prose.
 3. Owner/admin handles invitation approval; coordinate verification-email timing and reconcile the existing account/invitation/delivery state under authorization. The knowledge files intentionally contain no participant identity or private link.
 4. Observe the tester's actual understanding, explicit onboarding and first meaningful discovery, then a small authorized cohort. Use the existing local worksheet; report automation and human evidence separately.
@@ -24,7 +24,7 @@ Updated 2026-11-30. Working branch: `fix/invitation-continuation-review`; commit
 | Gap | Needed evidence / owner |
 | --- | --- |
 | Present hosted and participant state | Authorized narrowly scoped check when an operational task resumes; latest saved check is historical, not today's guarantee |
-| Approval for additional UX deployment | Explicit owner decision after screenshot review |
+| Approved test-draft deployment completion | Current one-time approval covers reviewed UX only; hosted verification still required |
 | Real-device onboarding and voluntary demand/retention | Consented human sessions and due follow-up windows |
 | Current dependency vulnerabilities | Authorized fresh assessment; do not reuse October findings as current |
 | Ongoing backup custody/off-machine copy and recovery currency | Authorized operator review; a past one-time waiver does not settle this |
