@@ -36,3 +36,8 @@ output/invitation-policy/functions/
 output/invitation-policy/deployment-temp/
 output/hosted-update/linux-package/
 output/hosted-update/functions/
+
+dist-invitation-release/
+output/invitation-release/functions/
+output/invitation-release/deployment-temp/
+output/invitation-release/linux-package/

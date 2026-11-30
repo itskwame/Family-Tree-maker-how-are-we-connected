@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "kind": "home",
+      "width": 1280,
+      "noOverflow": true,
+      "contextVisible": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "personal",
+      "width": 1280,
+      "noOverflow": true,
+      "contextVisible": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "group",
+      "width": 1280,
+      "noOverflow": true,
+      "contextVisible": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "home",
+      "width": 390,
+      "noOverflow": true,
+      "contextVisible": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "personal",
+      "width": 390,
+      "noOverflow": true,
+      "contextVisible": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "group",
+      "width": 390,
+      "noOverflow": true,
+      "contextVisible": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "home",
+      "width": 320,
+      "noOverflow": true,
+      "contextVisible": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "personal",
+      "width": 320,
+      "noOverflow": true,
+      "contextVisible": true,
+      "runtimeErrors": 0
+    },
+    {
+      "kind": "group",
+      "width": 320,
+      "noOverflow": true,
+      "contextVisible": true,
+      "runtimeErrors": 0
+    }
+  ],
+  "hostedRequests": 0,
+  "emailsSent": 0,
+  "humanUsabilityEvidence": false
+}

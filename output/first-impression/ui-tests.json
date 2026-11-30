@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-30T02:43:18.277Z",
+  "passed": true,
+  "checks": [
+    "General recommendation uses canonical homepage with no family token or access grant",
+    "Family administrator approves and sends through the actual UI",
+    "Mobile newcomer follows email link, verifies, sees profile and joins without an operator",
+    "Account-free group request, creator review and single-email joining all work through the UI",
+    "Expired unverified account is reused for one replacement verification email and existing-profile claim"
+  ],
+  "localMailpitEmails": 3,
+  "realEmailsSent": 0,
+  "hostedWrites": false
+}

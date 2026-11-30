@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-30T00:24:12.937Z",
+  "passed": true,
+  "sourceTables": 96,
+  "exactCommittedApply": true,
+  "exactCommittedRollback": true,
+  "reapply": true,
+  "network": "none",
+  "ports": 0
+}

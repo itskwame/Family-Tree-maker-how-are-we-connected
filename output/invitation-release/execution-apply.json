@@ -1,0 +1,10 @@
+{
+  "stage": "apply",
+  "at": "2026-11-30T00:27:46.848Z",
+  "passed": true,
+  "role": "postgres",
+  "accounts": 4,
+  "ledger": 26,
+  "rls": 0,
+  "originalDataPreserved": true
+}

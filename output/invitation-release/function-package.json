@@ -1,0 +1,19 @@
+{
+  "functions": [
+    {
+      "name": "invitations",
+      "sha256": "7c3c7d74dd40bc18f7afb3ce48314d318ef88ed65cdf5d868629a2201d5e7e2c",
+      "runtime": "nodejs22.x",
+      "bundler": "nft",
+      "scheduled": false
+    },
+    {
+      "name": "upload",
+      "sha256": "77e34fb4d1349f6ca30d83a40db55f3df7fd086a16303eda37a3e117aa09145b",
+      "runtime": "nodejs22.x",
+      "bundler": "nft",
+      "scheduled": false
+    }
+  ],
+  "uploadUnchanged": true
+}

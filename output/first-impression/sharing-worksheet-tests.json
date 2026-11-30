@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "generalRecommendation": "Copied in one click from sharing panel; two from app",
+      "privateTokenAbsent": true
+    },
+    {
+      "worksheetConsentAndPause": true
+    }
+  ],
+  "hostedRequests": 0,
+  "emailsSent": 0,
+  "humanUsabilityEvidence": false
+}
