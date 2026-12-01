@@ -1,0 +1,38 @@
+[
+  {
+    "name": "landing-1440.png",
+    "sameDimensions": true,
+    "differentChannels": 0,
+    "totalChannels": 4142880
+  },
+  {
+    "name": "family-empty-1440.png",
+    "sameDimensions": true,
+    "differentChannels": 0,
+    "totalChannels": 6030720
+  },
+  {
+    "name": "family-active-1440.png",
+    "sameDimensions": true,
+    "differentChannels": 0,
+    "totalChannels": 7119360
+  },
+  {
+    "name": "landing-390.png",
+    "sameDimensions": true,
+    "differentChannels": 0,
+    "totalChannels": 1781910
+  },
+  {
+    "name": "family-empty-390.png",
+    "sameDimensions": true,
+    "differentChannels": 0,
+    "totalChannels": 2550600
+  },
+  {
+    "name": "family-active-390.png",
+    "sameDimensions": true,
+    "differentChannels": 0,
+    "totalChannels": 2866500
+  }
+]

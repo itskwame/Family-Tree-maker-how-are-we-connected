@@ -2,6 +2,12 @@
 
 Updated 2026-11-30. Working branch: `fix/invitation-continuation-review`; committed knowledge delivery: `d1a7486`. The owner subsequently approved committing/pushing this reviewed UX and deploying it to the existing test draft only. This is a one-time scoped release approval. Production remains locked; replacement email is explicitly on hold until availability is confirmed.
 
+## Latest release result
+
+**Verified 2026-11-30:** reviewed presentation committed/pushed to the existing development branch and deployed to the existing test draft. Six hosted screenshots match the approved gallery pixel-for-pixel; backend responses in that browser check were synthetic. Frozen invitation/upload functions reused; production lock verified after deployment. No database writes or email sends. Evidence and explicit limits: [release report](../../output/customer-experience-release/README.md).
+
+**Incomplete check:** permission for the separate read-only post-deployment database/account/auth comparison was declined. Do not describe it as passed. Preflight was read-only and passed; real-user journey remains next.
+
 ## Latest completed work
 
 - Reused the first-impression implementation rather than recreating it. Verified the frozen release JavaScript against its saved manifest: the recorded hosted artifact contains the abstract illustration; the earlier local review already has the labeled example. No new screenshot attachment was available to conclusively identify the owner's exact viewed images. No live hosting access was needed.
@@ -13,8 +19,8 @@ Updated 2026-11-30. Working branch: `fix/invitation-continuation-review`; commit
 
 ## Next actions, not standing permissions
 
-1. Owner approved the current screenshot package for the existing test draft. Complete scoped deployment and hosted verification; record the result here before real-user testing.
-2. After explicit release approval, an operator packages and validates the exact test-draft update with the existing restrictions. Consult [deployment](deployment.md), not old next-step prose.
+1. Owner/admin may approve the existing known-adult invitation using the approval-only review queue. Do not create a duplicate or use the combined approve-and-send flow.
+2. Wait for owner confirmation of recipient availability before any replacement email. Independent post-deployment preservation comparison remains incomplete after permission was declined; do not silently retry it.
 3. Owner/admin handles invitation approval; coordinate verification-email timing and reconcile the existing account/invitation/delivery state under authorization. The knowledge files intentionally contain no participant identity or private link.
 4. Observe the tester's actual understanding, explicit onboarding and first meaningful discovery, then a small authorized cohort. Use the existing local worksheet; report automation and human evidence separately.
 5. Maintain these pages and add the short continuity observation after substantive tasks. Review the first five ordinary development tasks before considering a separately approved Trail experiment; installation remains deferred.
@@ -24,7 +30,7 @@ Updated 2026-11-30. Working branch: `fix/invitation-continuation-review`; commit
 | Gap | Needed evidence / owner |
 | --- | --- |
 | Present hosted and participant state | Authorized narrowly scoped check when an operational task resumes; latest saved check is historical, not today's guarantee |
-| Approved test-draft deployment completion | Current one-time approval covers reviewed UX only; hosted verification still required |
+| Post-deployment data/auth comparison | Not performed: permission declined; require renewed authorization before retrying |
 | Real-device onboarding and voluntary demand/retention | Consented human sessions and due follow-up windows |
 | Current dependency vulnerabilities | Authorized fresh assessment; do not reuse October findings as current |
 | Ongoing backup custody/off-machine copy and recovery currency | Authorized operator review; a past one-time waiver does not settle this |

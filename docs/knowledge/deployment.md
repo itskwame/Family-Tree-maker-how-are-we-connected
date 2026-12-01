@@ -6,13 +6,15 @@
 
 **Approved, 2026-11-30:** commit/push the reviewed customer-experience changes and deploy them to the existing test draft. Reuse the frozen invitation/upload functions; no migrations, paid services, new features or production unlock. Do not send replacement email until the owner confirms recipient availability. This approval applies only to this release, not future changes.
 
+**Completed:** test-draft presentation deployment and GitHub delivery; production lock retained. [Release report](../../output/customer-experience-release/README.md) records hosted visual checks and the declined post-deployment data/auth comparison. This is not standing authorization to redeploy or send email.
+
 ## Artifact and environment boundary
 
 - Default/release builds use [release-config.mjs](../../scripts/release-config.mjs); explicit target and reviewed public configuration are required. No legacy `.env` fallback or service key is allowed in the frontend.
 - [netlify.toml](../../netlify.toml) publishes `dist-release`. The release config also permits named, separately reviewed packaging outputs for past updates. This does not authorize publishing those folders.
 - Never publish the repository root, `public`, `output`, local fixtures, source archives or demo builds. A successful build is not deployment approval.
 - Reviewed test deployment uses scoped invitation/upload functions. Preserve the upload archive and server-only configuration when updating other assets. Scheduled maintenance/digest delivery are not included in the latest recorded invitation package.
-- Local UX source is ahead of the deployed frozen assets. Do not rebuild current HEAD and call it the previously approved package.
+- Identify each release by its frozen manifest. The current presentation release is under `output/customer-experience-release`; the prior invitation release is retained for rollback review. Do not rebuild a later HEAD and call it an earlier approved package.
 
 ## Required review for a future operational task
 

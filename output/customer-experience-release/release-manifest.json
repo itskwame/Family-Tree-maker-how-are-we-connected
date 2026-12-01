@@ -1,0 +1,71 @@
+{
+  "websiteFiles": [
+    {
+      "file": "_headers",
+      "sha256": "6487393955d6c9e430042a35f5a4c3cf5296c0b5f9aaed9c88b25430f8d12db6",
+      "bytes": 163
+    },
+    {
+      "file": "_redirects",
+      "sha256": "f90462d57211eedaef87f9bf9eb14eba17383c0a07e65c36c7ab33ee7d01d5cb",
+      "bytes": 60
+    },
+    {
+      "file": "assets/elk-worker.min-CA_rswGg.js",
+      "sha256": "30c1f1db1d6e769b4e1206c46af92f0dd545845e1990badabc545bf46b2df217",
+      "bytes": 1433740
+    },
+    {
+      "file": "assets/elk.bundled-rAhhgNZn.js",
+      "sha256": "ad917ddb12cf44e678cbe39a7111b668190ba08079955e232da657c92f91435d",
+      "bytes": 1441096
+    },
+    {
+      "file": "assets/layout.worker-D-i2Hz87.js",
+      "sha256": "8595d1ad0d82242b38c8538b72b88133381741f70d4553362e16889a6d8d80b1",
+      "bytes": 10396
+    },
+    {
+      "file": "assets/phase6-BlWOm5Ag.css",
+      "sha256": "e14e3eb3e6524eaf89e4bfa12a7a38079780b76258e04de1116612a100ab8eab",
+      "bytes": 24049
+    },
+    {
+      "file": "assets/phase6-BrVWHneu.js",
+      "sha256": "a3153024d818824fd736d1b871d139a3da0f19cc60d5b74b5e98f8964398e72a",
+      "bytes": 435558
+    },
+    {
+      "file": "index.html",
+      "sha256": "c3493bbd2d30b447d454e35715413e742457bedb039635ed16073b2a1264e15e",
+      "bytes": 382
+    },
+    {
+      "file": "phase6.html",
+      "sha256": "c3493bbd2d30b447d454e35715413e742457bedb039635ed16073b2a1264e15e",
+      "bytes": 382
+    },
+    {
+      "file": "release-manifest.json",
+      "sha256": "40a73fece960671b45575cae534c2833e91ebafc46b4efd59cdadec342c67f62",
+      "bytes": 165
+    }
+  ],
+  "functions": [
+    {
+      "name": "invitations",
+      "sha256": "7c3c7d74dd40bc18f7afb3ce48314d318ef88ed65cdf5d868629a2201d5e7e2c",
+      "runtime": "nodejs22.x",
+      "bundler": "nft",
+      "scheduled": false
+    },
+    {
+      "name": "upload",
+      "sha256": "77e34fb4d1349f6ca30d83a40db55f3df7fd086a16303eda37a3e117aa09145b",
+      "runtime": "nodejs22.x",
+      "bundler": "nft",
+      "scheduled": false
+    }
+  ],
+  "uploadFunctionSha256": "77e34fb4d1349f6ca30d83a40db55f3df7fd086a16303eda37a3e117aa09145b"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-30",
+  "sourceCommit": "f6e5c5bb5f1201b07a78a3b517e75b6f5fdb9f8b",
+  "deploymentState": "ready",
+  "testDraftOnly": true,
+  "productionLockedAfterDeployment": true,
+  "frozenBackendFunctionsUnchanged": true,
+  "hostedScreenshotsMatchApprovedGallery": true,
+  "screenshotsCompared": 6,
+  "viewports": [
+    1440,
+    390
+  ],
+  "backendInBrowserReview": "synthetic responses intercepted; no real-account login",
+  "releaseBoundaryChecksPassed": true,
+  "databaseWritesPerformed": 0,
+  "emailsSent": 0,
+  "postDeploymentDatabaseAndAuthComparison": "not performed: permission declined",
+  "preflight": "production locked; signup disabled; existing invitation valid and pending approval",
+  "paidServicesActivated": false
+}
